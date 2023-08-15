@@ -1,3 +1,4 @@
 ![GDataSystems](https://github.com/Lanjal/GDataSystems/blob/master/img/oGDSicon.png)
 <h1>GDataSystems</h1>
 <a href="https://github.com/Lanjal/GDataSystems/wiki#welcome-to-the-gdatasystems-wiki">Home</a>
+<a href="https://github.com/Lanjal/GDataSystems/wiki/Server-Setup">Server Setup</a>
