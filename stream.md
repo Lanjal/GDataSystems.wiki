@@ -13,4 +13,4 @@
 <img width="1026" alt="Captura de Tela 2023-08-15 às 15 37 59" src="https://github.com/Lanjal/GDataSystems/assets/18151972/7805d619-5fbb-4794-86cc-6b2a7f7cb9be"><br><br>
 <p>The resulting sampling points can be clipped using the project polygon if necessary. You can do this using <b>Vector-&gt;Geoprocessing Tools-&gt;Clip…</b> menu item.</p>
 <img width="1007" alt="Captura de Tela 2023-08-15 às 15 40 40" src="https://github.com/Lanjal/GDataSystems/assets/18151972/7e857f3f-5712-4da1-926f-dc03d05ac789"><br><br>
-<p>This file will used during the creation of base maps that will integrate the apps.</p>
+<p>This file will be used during the creation of base maps that will integrate the apps.</p>
