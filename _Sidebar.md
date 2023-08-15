@@ -5,7 +5,7 @@
 <a href="https://github.com/Lanjal/GDataSystems/wiki/Database">Database Setup</a><br>
 <a href="https://github.com/Lanjal/GDataSystems/wiki/Plugins">QGIS Plugins</a><br>
 <li><a href="https://github.com/Lanjal/GDataSystems/wiki/grid">grid_builder Plugin</a><br>
-<l1><a href="https://github.com/Lanjal/GDataSystems/wiki/stream">stream_builder Plugin</a><br>
+<li><a href="https://github.com/Lanjal/GDataSystems/wiki/stream">stream_builder Plugin</a><br>
 <a href="https://github.com/Lanjal/GDataSystems/wiki/Soil-App">GDS-Soil App</a><br>
 <a href="https://github.com/Lanjal/GDataSystems/wiki/Stream-App">GDS-StreamSed App</a><br>
 <a href="https://github.com/Lanjal/GDataSystems/wiki/Auger-App">GDS-Auger App</a><br>
