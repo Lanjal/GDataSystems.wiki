@@ -7,3 +7,11 @@
 <pre>/home/<b>username</b>/.local/share/QGIS/QGIS3/profiles/default/python/plugins</pre>
 <h4>Using OSX OS</h4>
 <pre>/Users/<b>username</b>/Library/Application Support/QGIS/QGIS3/profiles/default/python/plugins</pre>
+<p>The following python libraries need to be installed on your system to run the stream sediment plugin:</p>
+<li>numpy     <li>pysheds      <li>osgeo     <li>shapely     <li>fiona     <li>itertools     <li>pandas     <li>geopandas 
+<p>1 - Execute asw4 shell as administrator (usually located at C:\Program Files\QGIS 3.22.4)
+<img width="663" alt="Captura de Tela 2023-08-15 às 14 58 45" src="https://github.com/Lanjal/GDataSystems/assets/18151972/516ead2f-11d0-4b80-a76f-ee2b1736735b">
+<br>
+<img width="694" alt="Captura de Tela 2023-08-15 às 14 59 50" src="https://github.com/Lanjal/GDataSystems/assets/18151972/b6df1c68-1b31-4bd0-a94e-ee369a0cf2c7">
+<br>
+<p>2 – Check which library is already installed using <b>pip list</b></p>
