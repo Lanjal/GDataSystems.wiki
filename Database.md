@@ -1,0 +1,154 @@
+<h1>Postgis Database</h1>
+<p>The following instructions presents a standard database and a customized version can be implemented accordingly with a Project needs. The entire system (apps, WEB, and shiny dashboard) will work integrated with the PostgreSQL-Postgis database.</p>
+<p>On your server create a database using the commands below. </p>
+<pre>createdb <b>gds</b>  --encoding=utf-8
+psql <b>gds</b> -c "CREATE EXTENSION postgis"</p></pre>
+
+<p>The next step is to create the set of tables on your database (gds). </p>
+<pre>CREATE TABLE soil (
+ id           serial,
+ project      varchar(50), 
+ target       varchar(50), 
+ point        varchar(50) NOT NULL UNIQUE,
+ sample       varchar(50) UNIQUE,
+ duplicate    varchar(50),
+ blank        varchar(50),
+ standard     varchar(50),
+ resample     varchar(50),
+ type0        varchar(50),
+ utme         numeric(15,7) NOT NULL,
+ utmn         numeric(15,7) NOT NULL,
+ elev         numeric(7,3) NOT NULL, 
+ geom         geometry(POINTZ,32723), --Adjust to project SRID
+ datum 	      varchar(50) NOT NULL DEFAULT 'WGS84',
+ _zone 	      integer NOT NULL DEFAULT 23,--Adjust to Project UTM ZONE
+ ns 	      varchar(2) NOT NULL DEFAULT 'S', --S  South e N  North
+ prfltype     varchar(50),              
+ depthm       numeric(7,2),          
+ colour       varchar(50),
+ sampletype   varchar(50),
+ granul       varchar(50),
+ morpho       varchar(50),
+ fragments    varchar(50),
+ magnetism    varchar(50),
+ vegetation   text,
+ weight       numeric(6,2),
+ resp 	      varchar(50), 
+ _date        date,                 
+ obs          text,  
+ sampled      boolean,  
+ tstp         timestamp NOT NULL DEFAULT now(),
+ who          varchar(50)  NOT NULL
+);
+
+
+
+CREATE TABLE strmsed (
+ id           serial,
+ project      varchar(50),
+ target       varchar(50),
+ point        varchar(50) NOT NULL UNIQUE,
+ sample       varchar(50) UNIQUE,
+ duplicate    varchar(50),
+ blank        varchar(50),
+ standard     varchar(50),
+ resample     varchar(50),
+ type0        varchar(50),
+ utme         numeric(15,7) NOT NULL,
+ utmn         numeric(15,7) NOT NULL,
+ elev         numeric(7,3) NOT NULL,
+ geom         geometry(POINTZ,32723), --Adjust to project SRID
+ datum 	      varchar(50) NOT NULL DEFAULT 'WGS84',
+ _zone 	      integer NOT NULL DEFAULT 23,--Adjust to Project UTM ZONE
+ ns 	      varchar(2) NOT NULL DEFAULT 'S', --S  South e N  North
+ descr	      text, 
+ concentrad   boolean, 
+ fragments    text,
+ matrix	      text,
+ comp_frag    text,
+ compactatn   text,
+ environ      text,
+ resp 	      varchar(50), 
+ _date        date,
+ obs          text,
+ sampled      boolean,
+ tstp         timestamp NOT NULL DEFAULT now(),
+ who          varchar(50)  NOT NULL
+);
+
+CREATE USER gdatasystems WITH PASSWORD 'secret';
+GRANT SELECT,INSERT,UPDATE,DELETE ON soil TO gdatasystems;
+GRANT SELECT,UPDATE ON soil_id_seq TO gdatasystems;
+GRANT SELECT,INSERT,UPDATE,DELETE ON strmsed TO gdatasystems;
+GRANT SELECT,UPDATE ON strmsed_id_seq TO gdatasystems;
+
+CREATE TABLE lookup (
+field varchar(100),code integer, text1 varchar(200),UNIQUE(field,code)
+); 
+
+INSERT INTO lookup VALUES('type0',1,'ORIGINAL');
+INSERT INTO lookup VALUES('type0',2,'QAQC');
+INSERT INTO lookup VALUES('ns',1,'S');
+INSERT INTO lookup VALUES('ns',2,'N');
+INSERT INTO lookup VALUES('prfltype',1,'HOR. B');
+INSERT INTO lookup VALUES('prfltype',2,'HOR. A');
+INSERT INTO lookup VALUES('prfltype',3,'REGOLITH');
+INSERT INTO lookup VALUES('sampletype',1,'GRID');
+INSERT INTO lookup VALUES('sampletype',2,'PUNCTUAL');
+INSERT INTO lookup VALUES('granul',1,'CLAY');
+INSERT INTO lookup VALUES('granul',2,'SILT');
+INSERT INTO lookup VALUES('granul',3,'SAND');
+INSERT INTO lookup VALUES('granul',4,'PEBBLE');
+INSERT INTO lookup VALUES('granul',5,'GRAVEL');
+INSERT INTO lookup VALUES('morpho',1,'FLATLAND');
+INSERT INTO lookup VALUES('morpho',2,'PLATEAU');
+INSERT INTO lookup VALUES('morpho',3,'VALE');
+INSERT INTO lookup VALUES('morpho',4,'SLOPE');
+INSERT INTO lookup VALUES('fragments',1,'NONE');
+INSERT INTO lookup VALUES('fragments',2,'LITTLE');
+INSERT INTO lookup VALUES('fragments',3,'MEDIUM');
+INSERT INTO lookup VALUES('fragments',4,'ABUNDANT');
+INSERT INTO lookup VALUES('colour',1,'WHITE');
+INSERT INTO lookup VALUES('colour',2,'BEIGE');
+INSERT INTO lookup VALUES('colour',3,'YELLOW');
+INSERT INTO lookup VALUES('colour',4,'ORANGE');
+INSERT INTO lookup VALUES('colour',5,'GREEN');
+INSERT INTO lookup VALUES('colour',6,'GREENISH');
+INSERT INTO lookup VALUES('colour',7,'REDISH');
+INSERT INTO lookup VALUES('colour',8,'RED');
+INSERT INTO lookup VALUES('colour',9,'BROWN');
+INSERT INTO lookup VALUES('colour',10,'DARK GRAY');
+INSERT INTO lookup VALUES('colour',11,'GRAY');
+INSERT INTO lookup VALUES('colour',12,'LIGHT GRAY');
+INSERT INTO lookup VALUES('colour',13,'BLACK');
+INSERT INTO lookup VALUES('Vegetation',1,'N.A.');
+INSERT INTO lookup VALUES('Vegetation',2,'GRASSLAND');
+INSERT INTO lookup VALUES('Vegetation',3,'SAVANNA');
+INSERT INTO lookup VALUES('Vegetation',4,'WOODLAND');
+INSERT INTO lookup VALUES('Vegetation',5,'JUNGLE');
+INSERT INTO lookup VALUES('Vegetation',6,'RIPARIAN FORREST');
+INSERT INTO lookup VALUES('Vegetation',7,'BOREAL FORREST');
+INSERT INTO lookup VALUES('Vegetation',8,'TUNDRA');
+INSERT INTO lookup VALUES('Vegetation',9,'DESERT');
+INSERT INTO lookup VALUES('magnetism',1,'NONE');
+INSERT INTO lookup VALUES('magnetism',2,'WEAK');
+INSERT INTO lookup VALUES('magnetism',3,'MODERATE');
+INSERT INTO lookup VALUES('magnetism',4,'STRONG');
+ 
+GRANT SELECT ON lookup TO gdatasystems;
+
+CREATE FUNCTION getloo1(fi character varying, _id integer) RETURNS text
+    LANGUAGE plpgsql
+    AS $_$
+  DECLARE
+     fie ALIAS FOR $1;
+	 cod ALIAS FOR $2;
+     res lookup.text1%TYPE;
+  BEGIN
+     SELECT INTO res text1 FROM lookup 
+	 WHERE field = fie AND code=cod;
+     return res ;
+  END;
+$_$;</pre>
+
+<p><b>gds</b>, <b>secret</b> and <b>gdatasystems</b> are respectively the database name, password and user that are used as the system connection parameters for apps, QGiS and dashboard (<u><b>REPLACE THEM PROPERLY</b></u>). The Postgis database server IP address or domain name (Host) is also necessary to make the connections.</p>
