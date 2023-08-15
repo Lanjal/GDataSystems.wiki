@@ -15,7 +15,7 @@
     <li> Set a buffer dimension in metres (for irregular polygons)
 <p>The message bellow will appear once you execute the plugin:</p>
 <img width="382" alt="Captura de Tela 2023-08-15 às 15 25 35" src="https://github.com/Lanjal/GDataSystems/assets/18151972/10a63a63-6ac6-4e64-a071-d41c6dc5e00b"><br><br>
-<p>A temporary point shapefile called gridpoints is created containing the sampling points. This file will used during the creation of base maps that will integrate the apps.</p>
+<p>A temporary point shapefile called gridpoints is created containing the sampling points. This file will be used during the creation of base maps that will integrate the apps.</p>
 <img width="981" alt="Captura de Tela 2023-08-15 às 15 29 30" src="https://github.com/Lanjal/GDataSystems/assets/18151972/a13b1317-f022-455b-8d45-abc51c081be3">
 
 
