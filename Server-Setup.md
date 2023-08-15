@@ -51,36 +51,35 @@ sudo apt-get install gdal-bin proj-bin libgdal-dev libproj-dev</pre>
  install.packages('rmarkdown')
  q()</pre>
 
-Installing shiny
-sudo apt-get install gdebi-core
+<p><u>Installing shiny</u></p>
+<pre>sudo apt-get install gdebi-core
 wget https://download3.rstudio.org/ubuntu-18.04/x86_64/shiny-server-1.5.20.1002-amd64.deb
-sudo gdebi shiny-server-1.5.20.1002-amd64.deb
+sudo gdebi shiny-server-1.5.20.1002-amd64.deb</pre>
 
-Configuring shiny as a server
- sudo a2enmod proxy
- sudo a2enmod proxy_http
- sudo a2enmod proxy_wstunnel
- nano /etc/apache2/sites-enabled/000-default.conf
+<p><u>Configuring shiny as a server</u></p>
+<pre>sudo a2enmod proxy
+sudo a2enmod proxy_http sudo a2enmod proxy_wstunnel
+nano /etc/apache2/sites-enabled/000-default.conf</pre>
 
-Add the following to the file at the end.
-      <Proxy /shiny/>
+<p><u>Add the following to the file at the end.<u></p>
+<pre>      &lt;Proxy /shiny/&gt;
                 Allow from localhost
-        </Proxy>
+        &lt;/Proxy&gt;
         ProxyPreserveHost On
         ProxyPass /shiny/ http://localhost:3838/
         ProxyPassReverse /shiny/ http://localhost:3838/
-        DocumentRoot /var/www/html
+        DocumentRoot /var/www/html</pre>
 
-Add the following lines to the file /etc/shiny-server/shiny-server.conf
-disable_websockets true;
-sanitize_errors off;disable_protocols xdr-streaming xhr-streaming iframe-eventsource iframe-htmlfile;
+<p><u>Add the following lines to the file /etc/shiny-server/shiny-server.conf</u></p>
+<pre>disable_websockets true;
+sanitize_errors off;disable_protocols xdr-streaming xhr-streaming iframe-eventsource iframe-htmlfile;</pre>
 
-Installing PHP
- sudo apt -y install software-properties-common
- sudo add-apt-repository ppa:ondrej/php
- sudo apt-get update
- sudo apt -y install php7.4
- sudo apt-get install php7.4-pgsql
- sudo apt install php7.4-mbstring
+<p><u>Installing PHP</u></p>
+<pre>sudo apt -y install software-properties-common
+sudo add-apt-repository ppa:ondrej/php
+sudo apt-get update
+sudo apt -y install php7.4
+sudo apt-get install php7.4-pgsql
+sudo apt install php7.4-mbstring</pre>
 
-That’s it! The server is now configured and ready to receive the mineral exploration database. 
+<p>That’s it! The server is now configured and ready to receive the mineral exploration database. 
