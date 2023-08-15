@@ -48,4 +48,29 @@
 <img width="700" alt="Captura de Tela 2023-08-15 às 17 05 35" src="https://github.com/Lanjal/GDataSystems/assets/18151972/69c705ef-b70a-4c72-8da8-9758e30e8e53"><br><br>
 <p>Name the output file <b>Geologymap.mbtiles</b>.</p>
 <img width="700" alt="Captura de Tela 2023-08-15 às 17 06 45" src="https://github.com/Lanjal/GDataSystems/assets/18151972/4dbfc135-6132-4d3f-a85d-3120ebade571"><br><br>
+<h3>Geophysical Map</h3>
+<p>Repeat the procedure by turning on the geophysical and hill shade layers.</p>
+<img width="700" alt="Captura de Tela 2023-08-15 às 17 22 48" src="https://github.com/Lanjal/GDataSystems/assets/18151972/3453114f-9590-4311-ab2a-b05a083607f7"><br><br>
+<p>Name the output file <b>Geophysicmap.mbtiles</b>.</p>
+<img width="700" alt="Captura de Tela 2023-08-15 às 17 24 21" src="https://github.com/Lanjal/GDataSystems/assets/18151972/86d27889-f890-4457-8031-186c557820e8"><br><br>
+<p>There is no limitation on the number of base maps created for each App, but a customization will be necessary for every demand.</p>
+
+<p>The standard App will have the following base maps using their respective mbtiles file names:</p>
+<li>Base Map 		– 	Basemap.mbtiles
+<li>Image Map 		– 	Imagemap.mbtiles
+<li>Topography	 	– 	Topomap.mbtiles
+<li>Targeting Map	 	– 	Targetingmap.mbtiles
+<li>Geological Map 	– 	Geologymap.mbtiles
+<li>Geophysical Map 	– 	Geophysicmap.mbtiles
+
+
+<p>The support files created above (mbtiles) and the four AOI files (<b>AOI.shp, AOI.dbf, AOI.prj and AOI.shx</b>) must be loaded into the app application folder usually located at: </p>
+
+<p>yourTablet\Internal Storage\Android\data\com.gdatasystems_gds_soil\files\</p>
+
+<p>and</p>
+
+<p>yourTablet\Internal Storage\Android\data\com.gdatasystems_gds_streamsed\files\</p>
+
+
 
