@@ -1,1 +1,1 @@
-<h1>GDS-STreamSed App</h1>
+<h1>GDS-StreamSed App</h1>
