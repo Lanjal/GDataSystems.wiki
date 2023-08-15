@@ -28,4 +28,11 @@
 <p>The MBTiles tool requests a series of parameters. Usually, they are minimum zoom of 8, maximum zoom of 16, Extent using the map canvas extent (adjust the canvas), DPI of 96 and the file name to create that must be saved it somewhere using the name <b>Basemap.mbtiles</b></p>
 <img width="587" alt="Captura de Tela 2023-08-15 às 16 40 42" src="https://github.com/Lanjal/GDataSystems/assets/18151972/6aaa9560-c8b1-4bc5-aecd-1da8fbf35f24"><br><br>
 <p>After processing, the Map Tile is created.</p>
+<h4>Image Map</h4>
+<p>Repeat the procedure by turning on the image layer.</p>
+<img width="717" alt="Captura de Tela 2023-08-15 às 16 44 52" src="https://github.com/Lanjal/GDataSystems/assets/18151972/161b3993-9cc8-4f86-ac09-f0b60c453d44"><br><br>
+<p>Name the output file <b>Imagemap.mbtiles</b>.</p>
+<img width="711" alt="Captura de Tela 2023-08-15 às 16 46 45" src="https://github.com/Lanjal/GDataSystems/assets/18151972/1d7cc33a-1df8-4f4c-8773-d060aab2dee5"><br><br>
+
+
 
