@@ -19,6 +19,6 @@
 <br><br>
 <p>3 – If some or all libraries are not present in the list, install them using:</p>
 <p><b>python -m pip install libraryName</b></p>
-<p>After installing the libraries needed, close the terminal, start QGIS and load the plugins using the menu <b>Plugins->Manage and Install Plugins</b>. 
+<p>After installing the libraries needed, close the terminal, start QGIS and load the grid_builder and stream_builder plugins using the menu <b>Plugins->Manage and Install Plugins</b>. 
 
 
