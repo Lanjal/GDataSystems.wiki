@@ -38,5 +38,10 @@
 <img width="700" alt="Captura de Tela 2023-08-15 às 16 50 33" src="https://github.com/Lanjal/GDataSystems/assets/18151972/f3e3ba6b-60e4-4736-b4bb-6e261a90f14b"><br><br>
 <p>Name the output file <b>Topomap.mbtiles</b>.</p>
 <img width="700" alt="Captura de Tela 2023-08-15 às 16 51 50" src="https://github.com/Lanjal/GDataSystems/assets/18151972/0e984689-9247-4592-bf18-7f857c96d82c"><br><br>
+<h3>Targeting Map</h3>
+<p>Repeat the procedure by turning on the targeting class and hill shade layers.</p>
+<img width="700" alt="Captura de Tela 2023-08-15 às 17 00 13" src="https://github.com/Lanjal/GDataSystems/assets/18151972/e27d3f60-810e-4541-9053-2ad9253bfa05"><br><br>
+<p>Name the output file <b>Targetingmap.mbtiles</b>.</p>
+<img width="700" alt="Captura de Tela 2023-08-15 às 17 01 28" src="https://github.com/Lanjal/GDataSystems/assets/18151972/a571341d-9312-48ac-9e4c-d0098869f50a"><br><br>
 
 
