@@ -76,11 +76,56 @@ CREATE TABLE strmsed (
  who          varchar(50)  NOT NULL
 );
 
+CREATE TABLE augerheader (
+ id         serial,
+ project    varchar(50),
+ target     varchar(50),
+ drillhole  varchar(100) NOT NULL UNIQUE,
+ utme       numeric(15,7) NOT NULL,
+ utmn       numeric(15,7) NOT NULL,
+ elev       numeric(7,3) NOT NULL,
+ geom       geometry(POINTZ,32723), --Adjust to project SRID
+ datum 	    varchar(50) NOT NULL DEFAULT 'WGS84',
+ _zone 	    integer NOT NULL DEFAULT 23,--Adjust to Project UTM ZONE
+ ns 	    varchar(2) NOT NULL DEFAULT 'S', --S  South e N  North
+ resp       varchar(50),
+ _start     date,
+ _end       date,
+ totdpth    numeric(6,3),
+ status     integer NOT NULL DEFAULT 0,
+ stpat      integer NOT NULL DEFAULT 0,
+ obs        text,
+ tstp       timestamp NOT NULL DEFAULT now(),
+ who        varchar(50)  NOT NULL
+);
+
+CREATE TABLE augerinterval (
+id          serial,
+drillhole   varchar(100) NOT NULL,
+sample      varchar(100),
+advance     numeric(7,2)NOT NULL,
+_from       numeric(7,2)NOT NULL,
+_to         numeric(7,2)NOT NULL,
+waterat     numeric(7,2),
+descr       text,
+weight      numeric(7,3),
+diametre    numeric(7,3),
+lithocode   varchar(50),
+resp 	    varchar(50),
+tstp        timestamp NOT NULL DEFAULT now(),
+who         varchar(50)  NOT NULL,
+UNIQUE(drillhole,sample,_from)
+);
+
 CREATE USER gdatasystems WITH PASSWORD 'secret';
 GRANT SELECT,INSERT,UPDATE,DELETE ON soil TO gdatasystems;
 GRANT SELECT,UPDATE ON soil_id_seq TO gdatasystems;
 GRANT SELECT,INSERT,UPDATE,DELETE ON strmsed TO gdatasystems;
 GRANT SELECT,UPDATE ON strmsed_id_seq TO gdatasystems;
+GRANT SELECT,INSERT,UPDATE,DELETE ON augerheader TO gdatasystems;
+GRANT SELECT,UPDATE ON augerheader_id_seq TO gdatasystems;
+GRANT SELECT,INSERT,UPDATE,DELETE ON augerinterval TO gdatasystems;
+GRANT SELECT,UPDATE ON augerinterval_id_seq TO gdatasystems;
 
 CREATE TABLE lookup (
 field varchar(100),code integer, text1 varchar(200),UNIQUE(field,code)
@@ -138,6 +183,30 @@ INSERT INTO lookup VALUES('magnetism',4,'STRONG');
 GRANT SELECT ON lookup TO gdatasystems;
 
 CREATE FUNCTION getloo1(fi character varying, _id integer) RETURNS text
+  LANGUAGE plpgsql
+    AS $_$
+  DECLARE
+     fie ALIAS FOR $1;
+	 cod ALIAS FOR $2;
+     res lookup.text1%TYPE;
+  BEGIN
+     SELECT INTO res text1 FROM lookup 
+	 WHERE field = fie AND code=cod;
+     return res ;
+  END;
+$_$;
+
+CREATE TABLE litho (
+field 	varchar(50) NOT NULL,
+cat  	integer NOT NULL,
+code 	varchar(10) NOT NULL,
+text1 	varchar(200),
+UNIQUE(field,cat,code)
+); 
+
+
+GRANT SELECT ON litho TO gdatasystems;
+CREATE FUNCTION getlitho(fi character varying, _id character varying) RETURNS text
     LANGUAGE plpgsql
     AS $_$
   DECLARE
@@ -149,6 +218,14 @@ CREATE FUNCTION getloo1(fi character varying, _id integer) RETURNS text
 	 WHERE field = fie AND code=cod;
      return res ;
   END;
-$_$;</pre>
+$_$;
+
+CREATE TABLE pal(
+pal_code  varchar(20) UNIQUE NOT NULL,
+r         int,
+g         int,
+b         int,
+a         int
+);</pre>
 
 <p><b>gds</b>, <b>secret</b> and <b>gdatasystems</b> are respectively the database name, password and user that are used as the system connection parameters for apps, QGiS and dashboard (<u><b>REPLACE THEM PROPERLY</b></u>). The Postgis database server IP address or domain name (Host) is also necessary to make the connections.</p>
