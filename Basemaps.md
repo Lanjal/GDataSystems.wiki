@@ -33,6 +33,10 @@
 <img width="700" alt="Captura de Tela 2023-08-15 às 16 44 52" src="https://github.com/Lanjal/GDataSystems/assets/18151972/161b3993-9cc8-4f86-ac09-f0b60c453d44"><br><br>
 <p>Name the output file <b>Imagemap.mbtiles</b>.</p>
 <img width="700" alt="Captura de Tela 2023-08-15 às 16 46 45" src="https://github.com/Lanjal/GDataSystems/assets/18151972/1d7cc33a-1df8-4f4c-8773-d060aab2dee5"><br><br>
-
+<h4>Topography Map</h4>
+<p>Repeat the procedure by turning on the DEM, hill shade and contour layers.</p>
+<img width="700" alt="Captura de Tela 2023-08-15 às 16 50 33" src="https://github.com/Lanjal/GDataSystems/assets/18151972/f3e3ba6b-60e4-4736-b4bb-6e261a90f14b"><br><br>
+<p>Name the output file <b>Topomap.mbtiles</b>.</p>
+<img width="700" alt="Captura de Tela 2023-08-15 às 16 51 50" src="https://github.com/Lanjal/GDataSystems/assets/18151972/0e984689-9247-4592-bf18-7f857c96d82c"><br><br>
 
 
