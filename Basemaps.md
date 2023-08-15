@@ -1,1 +1,26 @@
 <h1>Base Maps</h1>
+<p>GDataSystems uses base maps that are loaded into the Apps with the objective to guide the process of data acquisition (Sampling and drilling). 6 base maps are used by the standard Apps, but they can be customized to add more base maps if necessary. The basic set consists of:</p>
+
+    <li> Base Map – Local cartography
+    <li> Image Map – Medium resolution images
+    <li> Topography – topographic map and elevation contour lines
+    <li> Targeting Map – Satellite composition or classification map
+    <li> Geological Map – Basic geological and structural map
+    <li> Geophysical Map – Geophysical data
+
+<p>Area of Interest (AOI or Project Area or tenement or claim) shapefile is also part of the data loaded into GDataSystems.<p>
+
+<p>The following instructions will show how to create each one of these base maps and were to load them on your tablet loaded with one or more of these Apps: GDS-Soil, GDS-StreamSed and GDS-Auger.
+
+<p>OSM uses latlong coordinate system, so we must create the AOI shapefile and the base map tiles using this coordinate system (4326).</p>
+
+<p>All the maps created can be accessed offline since they are loaded inside the tablet.</p>
+
+<h4>AOI</h4>
+
+<p>The area of interest polygon can be loaded into the app, and it should be exported as polyline and converted to latlong (WGS84). This can be done by selecting the <b>Save features as…</b> tool.</p>
+
+<img width="425" alt="Captura de Tela 2023-08-15 às 16 29 02" src="https://github.com/Lanjal/GDataSystems/assets/18151972/6bc0c69c-9d1e-459f-82f1-88aa9979ec99"><br><br>
+<p>Fill the parameters as displayed bellow:</p>
+<img width="376" alt="Captura de Tela 2023-08-15 às 16 30 46" src="https://github.com/Lanjal/GDataSystems/assets/18151972/9d0251ee-b8e5-4e9d-a36b-5970100e3a9b"><br><br>
+
