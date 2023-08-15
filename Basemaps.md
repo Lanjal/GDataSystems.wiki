@@ -15,25 +15,25 @@
 
 <p>All the maps created can be accessed offline since they are loaded inside the tablet.</p>
 
-<h4>AOI</h4>
+<h3>AOI</h3>
 
 <p>The area of interest polygon can be loaded into the app, and it should be exported as polyline and converted to latlong (WGS84). This can be done by selecting the <b>Save features as…</b> tool.</p>
 
 <img width="425" alt="Captura de Tela 2023-08-15 às 16 29 02" src="https://github.com/Lanjal/GDataSystems/assets/18151972/6bc0c69c-9d1e-459f-82f1-88aa9979ec99"><br><br>
 <p>Fill the parameters as displayed bellow:</p>
 <img width="425" alt="Captura de Tela 2023-08-15 às 16 30 46" src="https://github.com/Lanjal/GDataSystems/assets/18151972/9d0251ee-b8e5-4e9d-a36b-5970100e3a9b"><br><br>
-<h4>Base Map</h4>
+<h3>Base Map</h3>
 <p>This base map includes de cartographic (OSM) data, the sampling points and the interpreted drainage. The MBTiles tool can be accessed following <b>Processing Tools-&gt;Vector Tiles-&gt; Generate XYZ Tiles (MBTiles)</b>.</p> 
 <img width="700" alt="Captura de Tela 2023-08-15 às 16 38 20" src="https://github.com/Lanjal/GDataSystems/assets/18151972/b662828e-1f52-4a77-808f-7da44b7e26be"><br><br>
 <p>The MBTiles tool requests a series of parameters. Usually, they are minimum zoom of 8, maximum zoom of 16, Extent using the map canvas extent (adjust the canvas), DPI of 96 and the file name to create that must be saved it somewhere using the name <b>Basemap.mbtiles</b></p>
 <img width="700" alt="Captura de Tela 2023-08-15 às 16 40 42" src="https://github.com/Lanjal/GDataSystems/assets/18151972/6aaa9560-c8b1-4bc5-aecd-1da8fbf35f24"><br><br>
 <p>After processing, the Map Tile is created.</p>
-<h4>Image Map</h4>
+<h3>Image Map</h3>
 <p>Repeat the procedure by turning on the image layer.</p>
 <img width="700" alt="Captura de Tela 2023-08-15 às 16 44 52" src="https://github.com/Lanjal/GDataSystems/assets/18151972/161b3993-9cc8-4f86-ac09-f0b60c453d44"><br><br>
 <p>Name the output file <b>Imagemap.mbtiles</b>.</p>
 <img width="700" alt="Captura de Tela 2023-08-15 às 16 46 45" src="https://github.com/Lanjal/GDataSystems/assets/18151972/1d7cc33a-1df8-4f4c-8773-d060aab2dee5"><br><br>
-<h4>Topography Map</h4>
+<h3>Topography Map</h3>
 <p>Repeat the procedure by turning on the DEM, hill shade and contour layers.</p>
 <img width="700" alt="Captura de Tela 2023-08-15 às 16 50 33" src="https://github.com/Lanjal/GDataSystems/assets/18151972/f3e3ba6b-60e4-4736-b4bb-6e261a90f14b"><br><br>
 <p>Name the output file <b>Topomap.mbtiles</b>.</p>
@@ -43,5 +43,9 @@
 <img width="700" alt="Captura de Tela 2023-08-15 às 17 00 13" src="https://github.com/Lanjal/GDataSystems/assets/18151972/e27d3f60-810e-4541-9053-2ad9253bfa05"><br><br>
 <p>Name the output file <b>Targetingmap.mbtiles</b>.</p>
 <img width="700" alt="Captura de Tela 2023-08-15 às 17 01 28" src="https://github.com/Lanjal/GDataSystems/assets/18151972/a571341d-9312-48ac-9e4c-d0098869f50a"><br><br>
-
+<h3>Geological Map</h3>
+<p>Repeat the procedure by turning on the geological map and hill shade layers.</p>
+<img width="700" alt="Captura de Tela 2023-08-15 às 17 05 35" src="https://github.com/Lanjal/GDataSystems/assets/18151972/69c705ef-b70a-4c72-8da8-9758e30e8e53"><br><br>
+<p>Name the output file <b>Geologymap.mbtiles</b>.</p>
+<img width="700" alt="Captura de Tela 2023-08-15 às 17 06 45" src="https://github.com/Lanjal/GDataSystems/assets/18151972/4dbfc135-6132-4d3f-a85d-3120ebade571"><br><br>
 
