@@ -11,7 +11,14 @@
 <li>numpy     <li>pysheds      <li>osgeo     <li>shapely     <li>fiona     <li>itertools     <li>pandas     <li>geopandas 
 <p>1 - Execute asw4 shell as administrator (usually located at C:\Program Files\QGIS 3.22.4)
 <img width="663" alt="Captura de Tela 2023-08-15 às 14 58 45" src="https://github.com/Lanjal/GDataSystems/assets/18151972/516ead2f-11d0-4b80-a76f-ee2b1736735b">
-<br>
+<br><br>
 <img width="694" alt="Captura de Tela 2023-08-15 às 14 59 50" src="https://github.com/Lanjal/GDataSystems/assets/18151972/b6df1c68-1b31-4bd0-a94e-ee369a0cf2c7">
-<br>
+<br><br>
 <p>2 – Check which library is already installed using <b>pip list</b></p>
+<img width="742" alt="Captura de Tela 2023-08-15 às 15 02 07" src="https://github.com/Lanjal/GDataSystems/assets/18151972/e9da6d5b-7fdc-4950-b70c-ff2f25bbc27f">
+<br><br>
+<p>3 – If some or all libraries are not present in the list, install them using:</p>
+<p><b>python -m pip install libraryName</b></p>
+<p>After installing the libraries needed, close the terminal, start QGIS and load the plugins using the menu <b>Plugins->Manage and Install Plugins</b>. 
+
+
