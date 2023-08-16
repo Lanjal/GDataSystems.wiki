@@ -7,7 +7,13 @@
 <p>The following map screen will appear showing your current location as a yellow person or a white triangle.</p>
 <img width="900" alt="Captura de Tela 2023-08-16 às 12 09 49" src="https://github.com/Lanjal/GDataSystems/assets/18151972/25e67425-3ca4-42e3-b68d-974a37a69c17"><br><br>
 <p>The app menu is displayed by sliding your finger towards the screen centre at the tablet left border.</p>
-<img width="900" alt="Captura de Tela 2023-08-16 às 12 11 39" src="https://github.com/Lanjal/GDataSystems/assets/18151972/b1ee825d-28ff-4178-9b83-6516cf1cbdb8">
+<img width="900" alt="Captura de Tela 2023-08-16 às 12 11 39" src="https://github.com/Lanjal/GDataSystems/assets/18151972/b1ee825d-28ff-4178-9b83-6516cf1cbdb8"><br><br>
+<p>Selecting New sampling point will bring the following form to be completed accordingly. The latitude, longitude and elevation values are extracted from the tablet GPS at the location when the menu item is pressed.</p>
+<p>Fields in pink are mandatory to have a value where sample and point must be unique and depth grater than 0. The fields in salmon are optional and fields in beige are multiple choice drop boxes.</p>
+<img width="900" alt="Captura de Tela 2023-08-16 às 12 17 33" src="https://github.com/Lanjal/GDataSystems/assets/18151972/d0d75a83-e020-4853-ac92-4f90c2e73dcf"><br><br>
+<p>After filling the fields press insert sample and a brief “Success” message will appear.</p>
+<img width="900" alt="Captura de Tela 2023-08-16 às 12 20 17" src="https://github.com/Lanjal/GDataSystems/assets/18151972/be4eb2ec-f1a4-4c2a-88b7-4a8f5ac5c62f">
+
 
 
 
