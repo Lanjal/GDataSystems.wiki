@@ -1,4 +1,5 @@
 <h1>Stream_Builder Plugin</h1>
+<p>Note - this plugin is not working with Mac-OSX due to a problem with the pyshed library.</p>
 <p>To extract drainage junction points for stream sediment sampling a DEM in WGS84 Lat-Long covering the Project area will be necessary.</p>
 <img width="970" alt="Captura de Tela 2023-08-15 às 15 32 26" src="https://github.com/Lanjal/GDataSystems/assets/18151972/c3f48ac7-4e61-48d5-83c2-85b3992f16f8"><br><br>
 <p>This plugin will assist you in creating sampling points at any drainage junction that will assist you during the stream sediment sampling process. Start it up from the Plugin menu.</p>
