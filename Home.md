@@ -6,6 +6,6 @@
 <h3><a href="https://play.google.com/store/apps/details?id=com.gdatasystems.gds_streamsed">GDS-StreamSed</a></h3>
 <h3><a href="https://play.google.com/store/apps/details?id=com.gdatasystems.gds_auger">GDS-Auger</a></h3>
 
-<p>The next steps will be the <b>server setup, database setup, plugins installation, base maps creation and loading</b></p>
+<p>The next steps will be the <b>server setup, database setup, plugins installation, base maps creation and loading.</b> Follow these steps from the side menu.</p>
 
 <p> A system dashboard can easily be implemented using shiny.</p> 
