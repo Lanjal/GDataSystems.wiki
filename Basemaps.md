@@ -1,5 +1,5 @@
 <h1>Base Maps</h1>
-<p>GDataSystems uses base maps that are loaded into the Apps with the objective to guide the process of data acquisition (Sampling and drilling). 6 base maps are used by the standard Apps, but they can be customized to add more base maps if necessary. The basic set consists of:</p>
+<p>GDataSystems uses base maps that are loaded into the Apps with the objective to guide the process of data acquisition (sampling and drilling). 6 base maps are used by the standard Apps, but they can be customized to add more base maps if necessary. The basic set consists of:</p>
 <li>Base Map – Local cartography
 <li> Image Map – Medium resolution images
 <li> Topography – topographic map and elevation contour lines
