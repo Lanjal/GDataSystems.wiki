@@ -11,13 +11,30 @@
 <p>Selecting New sampling point will bring the following form to be completed accordingly. The latitude, longitude and elevation values are extracted from the tablet GPS at the location when the menu item is pressed.</p>
 <p>Fields in pink are mandatory to have a value where sample and point must be unique and depth grater than 0. The fields in salmon are optional and fields in beige are multiple choice drop boxes.</p>
 <img width="900" alt="Captura de Tela 2023-08-16 às 12 17 33" src="https://github.com/Lanjal/GDataSystems/assets/18151972/d0d75a83-e020-4853-ac92-4f90c2e73dcf"><br><br>
-<p>After filling the fields press insert sample and a brief “Success” message will appear.</p>
+<p>After filling the fields press insert sample and a brief “Success” message will appear. For each new sampling point entered, a new marker will appear on the map screen.</p>
 <img width="900" alt="Captura de Tela 2023-08-16 às 12 20 17" src="https://github.com/Lanjal/GDataSystems/assets/18151972/be4eb2ec-f1a4-4c2a-88b7-4a8f5ac5c62f"><br><br>
 <p>Now, touch the point presented as a green marker to get the following dialog:</p>
 <img width="900" alt="Captura de Tela 2023-08-16 às 12 24 08" src="https://github.com/Lanjal/GDataSystems/assets/18151972/61ca499a-467a-455a-aa98-a54a19161225"><br><br>
 <p>Press OK.The following form with the data that was already entered in this point will appear for editing or deletion.</p>
 <img width="900" alt="Captura de Tela 2023-08-16 às 12 25 20" src="https://github.com/Lanjal/GDataSystems/assets/18151972/8821c537-4151-4e8f-95d9-435fa523d5f3"><br><br>
 <p>Right after editing the map screen with the "Success" notification will be displayed. If you perform the deletion of the point the related marker and its data will disappear.</p>
+<p>The background map can be changed to the previously loaded map using Select base map menu item.Choose a map from the options presented accordingly with your needs.</p><p>The maps can be zoomed in during the sampling process to better locate your position and to match with more precision the planned location already included on the base maps.</p>
+<img width="900" alt="Captura de Tela 2023-08-16 às 12 35 55" src="https://github.com/Lanjal/GDataSystems/assets/18151972/b5107974-c755-4322-8a30-d2e32403b56e"><br><br>
+<p>Base map</p>
+<img width="900" alt="Captura de Tela 2023-08-16 às 12 40 57" src="https://github.com/Lanjal/GDataSystems/assets/18151972/325b0615-de1b-4a0b-9a66-86ff50ce0548"><br><br>
+<p>Base map zoomed in</p>
+<img width="900" alt="Captura de Tela 2023-08-16 às 12 46 58" src="https://github.com/Lanjal/GDataSystems/assets/18151972/ace98c43-aaac-43b9-b159-a43c08a15dcf"><br><br>
+<p>Satellite Image map</p>
+<img width="900" alt="Captura de Tela 2023-08-16 às 12 41 50" src="https://github.com/Lanjal/GDataSystems/assets/18151972/c2c9094f-c371-4a57-a8f2-c2396635c985"><br><br>
+<p>Topographic map</p>
+<img width="900" alt="Captura de Tela 2023-08-16 às 12 42 49" src="https://github.com/Lanjal/GDataSystems/assets/18151972/39fc7127-6d7e-4d8a-82be-b903615eb413"><br><br>
+<p>Targeting map</p>
+<img width="900" alt="Captura de Tela 2023-08-16 às 12 43 41" src="https://github.com/Lanjal/GDataSystems/assets/18151972/838f43bf-7ca1-46bf-ba26-bcfaa6576c47"><br><br>
+<p>Geological map</p>
+<img width="900" alt="Captura de Tela 2023-08-16 às 12 44 48" src="https://github.com/Lanjal/GDataSystems/assets/18151972/ecff61ea-026e-4016-b6b5-2e146bbfbdad"><br><br>
+<p>Geophysical map</p>
+<img width="900" alt="Captura de Tela 2023-08-16 às 12 45 43" src="https://github.com/Lanjal/GDataSystems/assets/18151972/56d3e2bb-6f67-4b85-8498-551a7beeb9d0"><br><br>
+
 
 
 
