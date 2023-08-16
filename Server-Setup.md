@@ -1,7 +1,7 @@
 # Server Setup
 <p>A standard VPS server will be suitable to use GDataSystems if it has a PostgreSQL-Postgis database server, a web server, and a shiny server.  The server will be accessed by its IP address or domain name and the connection parameters such as database name, username and password.
 
-<p>A standard VPS server will be suitable to host the database, web server, and shiny server. Here are the instructions to setup the server on a UBUNTU operating system.</p>
+<p>A standard VPS server will be suitable to host the database, web server, and shiny server. Here are the instructions on how to setup the server on a UBUNTU operating system.</p>
 <b>Configuring the GDataSystems server</b><br>
 
 <p><u>Installing PosgreSQL14</u></p>
@@ -16,7 +16,7 @@ postgres=# \password postgres
 postgres=# \q</pre>
 
 <p><u>Installing postgis 3</u></p>
-<pre>sudo sudo apt install gnupg2
+<pre>sudo apt install gnupg2
 sudo apt install postgis postgresql-14-postgis-3</pre>
 
 <p><u>Listening to all addresses  -Remember to open port 5432 </u></p>
