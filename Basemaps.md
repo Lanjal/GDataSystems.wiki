@@ -68,10 +68,10 @@
 
 <p><b>yourTablet</b>\Internal Storage\Android\data\com.gdatasystems_gds_soil\files\</p>
 
-<p>and</p>
+<p>and/or</p>
 
 <p><b>yourTablet</b>\Internal Storage\Android\data\com.gdatasystems_gds_streamsed\files\</p>
-<p>and</p>
+<p>and/or</p>
 
 <p><b>yourTablet</b>\Internal Storage\Android\data\com.gdatasystems_gds_auger\files\</p>
 <img width="700" alt="Captura de Tela 2023-08-15 às 17 35 04" src="https://github.com/Lanjal/GDataSystems/assets/18151972/7a320d5f-a7f0-4c13-9242-1854a6e92f12"><br><br>
