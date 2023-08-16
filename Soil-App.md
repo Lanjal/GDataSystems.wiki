@@ -41,8 +41,11 @@
 <img width="900" alt="Captura de Tela 2023-08-16 às 13 12 01" src="https://github.com/Lanjal/GDataSystems/assets/18151972/8ed1c43a-e1e5-4a0d-ad07-c5372833cf24"><br><br>
 <p>If a duplicate or problem occur during the upload you will get the following message (Error Uploading Data):</p>
 <img width="900" alt="Captura de Tela 2023-08-16 às 13 19 15" src="https://github.com/Lanjal/GDataSystems/assets/18151972/7c1726a8-b0b9-4420-82ac-8adf6dc6797b"><br><br>
-<p> But, if everything goes OK the following message will be displayed (Data Uploaded):</p>
+<p> But, if everything goes OK, the following message will be displayed (Data Uploaded):</p>
 <img width="1310" alt="Captura de Tela 2023-08-16 às 13 21 31" src="https://github.com/Lanjal/GDataSystems/assets/18151972/34011279-b807-44a0-bdda-db95a62aac90"><br><br>
+<p>To clean the internal database data select Erase internal data from the menu.</p>
+<img width="900" alt="Captura de Tela 2023-08-16 às 13 26 48" src="https://github.com/Lanjal/GDataSystems/assets/18151972/ddc43dbc-527a-4dcf-bd24-e0f6b6dcbf8a"><br><br>
+<p>After confirming using YES, the data will be backed-up as an internal app file and the collected data erased from the tablet.</p>
 
 
 
