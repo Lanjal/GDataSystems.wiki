@@ -34,8 +34,15 @@
 <img width="900" alt="Captura de Tela 2023-08-16 às 12 44 48" src="https://github.com/Lanjal/GDataSystems/assets/18151972/ecff61ea-026e-4016-b6b5-2e146bbfbdad"><br><br>
 <p>Geophysical map</p>
 <img width="900" alt="Captura de Tela 2023-08-16 às 12 45 43" src="https://github.com/Lanjal/GDataSystems/assets/18151972/56d3e2bb-6f67-4b85-8498-551a7beeb9d0"><br><br>
-
-
+<p>The data collected is uploaded to the server using the menu item Upload internal points to server. Prior to upload the data make sure that you have entered the correct credentials when you started the App (username, password, host, database name and SRID).</p>
+<p>The following screen message is displayed and note that automatically a CSV file is saved internally with the data collected.</p>
+<img width="900" alt="Captura de Tela 2023-08-16 às 13 09 03" src="https://github.com/Lanjal/GDataSystems/assets/18151972/2ad40376-dba3-4daf-9971-083c1b5e64d1"><br><br>
+<p>If you entered wrong credentials the following message (Connection Error) will be displayed:</p>
+<img width="900" alt="Captura de Tela 2023-08-16 às 13 12 01" src="https://github.com/Lanjal/GDataSystems/assets/18151972/8ed1c43a-e1e5-4a0d-ad07-c5372833cf24"><br><br>
+<p>If a duplicate or problem occur during the upload you will get the following message (Error Uploading Data):</p>
+<img width="900" alt="Captura de Tela 2023-08-16 às 13 19 15" src="https://github.com/Lanjal/GDataSystems/assets/18151972/7c1726a8-b0b9-4420-82ac-8adf6dc6797b"><br><br>
+<p> But, if everything goes OK the following message will be displayed (Data Uploaded):</p>
+<img width="1310" alt="Captura de Tela 2023-08-16 às 13 21 31" src="https://github.com/Lanjal/GDataSystems/assets/18151972/34011279-b807-44a0-bdda-db95a62aac90"><br><br>
 
 
 
