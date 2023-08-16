@@ -30,31 +30,16 @@
 <img width="1185" alt="Captura de Tela 2023-08-16 às 14 57 10" src="https://github.com/Lanjal/GDataSystems/assets/18151972/10fb7534-661c-4e91-93b4-c14d56f1be60"><br><br>
 <p>Geophysical map</p>
 <img width="1183" alt="Captura de Tela 2023-08-16 às 14 58 16" src="https://github.com/Lanjal/GDataSystems/assets/18151972/37519924-cb20-4a31-906a-e19ac4c5ea68"><br><br>
-
 <p>The data collected is uploaded to the server using the menu item Upload internal points to server. Prior to upload the data make sure that you have entered the correct credentials when you started the App (username, password, host, database name and SRID).</p>
 <p>The following screen message is displayed and note that automatically a CSV file is saved internally with the data collected.</p>
-![Screenshot_20230816_090545_GDS-StreamSed](https://github.com/Lanjal/GDataSystems/assets/18151972/405a76ea-5a16-4edf-88a8-4d2e0e6e8f49)
-
-<br><br>
-
+<img width="1185" alt="Captura de Tela 2023-08-16 às 20 11 01" src="https://github.com/Lanjal/GDataSystems/assets/18151972/649840ab-890e-49b4-b809-56f19008cb36"><br><br>
 <p>If you entered wrong credentials the following message (Connection Error) will be displayed:</p>
-![Screenshot_20230816_090553_GDS-StreamSed](https://github.com/Lanjal/GDataSystems/assets/18151972/ccb9a822-2f24-4363-8977-3d4e4a4f5185)
-
-<br><br>
-
+<img width="1185" alt="Captura de Tela 2023-08-16 às 20 12 22" src="https://github.com/Lanjal/GDataSystems/assets/18151972/3bbc0e51-b601-43ff-99a0-5a6a2e4549d0"><br><br>
 <p>If a duplicate or problem occur during the upload you will get the following message (Error Uploading Data):</p>
-
-
 <p> But, if everything goes OK, the following message will be displayed (Data Uploaded):</p>
-![Screenshot_20230816_091727_GDS-StreamSed](https://github.com/Lanjal/GDataSystems/assets/18151972/238c5f7a-d15f-4238-82aa-4525a306741b)
-
-<br><br>
-
+<img width="1185" alt="Captura de Tela 2023-08-16 às 20 13 24" src="https://github.com/Lanjal/GDataSystems/assets/18151972/17b1f6c8-1f71-494a-abb3-d528f975e446"><br><br>
 <p>To clean the internal database data select Erase internal data from the menu.</p>
-![Screenshot_20230816_090613_GDS-StreamSed](https://github.com/Lanjal/GDataSystems/assets/18151972/07a28d2a-80b5-40f3-aff3-e3fd1b05d9c3)
-
-
-<br><br>
+<img width="1183" alt="Captura de Tela 2023-08-16 às 20 14 11" src="https://github.com/Lanjal/GDataSystems/assets/18151972/0cfb58b4-8608-426e-84c5-a352b8708335"><br><br>
 
 <p>After confirming using YES, the data will be backed-up as an internal app file and the collected data erased from the tablet.</p>
 
