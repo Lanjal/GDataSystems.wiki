@@ -23,7 +23,7 @@
 <p>Fill the parameters as displayed bellow:</p>
 <img width="425" alt="Captura de Tela 2023-08-15 às 16 30 46" src="https://github.com/Lanjal/GDataSystems/assets/18151972/9d0251ee-b8e5-4e9d-a36b-5970100e3a9b"><br><br>
 <h3>Base Map</h3>
-<p>This base map includes de cartographic (OSM) data, the sampling points and the interpreted drainage. The MBTiles tool can be accessed following <b>Processing Tools-&gt;Vector Tiles-&gt; Generate XYZ Tiles (MBTiles)</b>.</p> 
+<p>This base map includes the cartographic (OSM) data, the sampling points and the interpreted drainage. The MBTiles tool can be accessed following <b>Processing Tools-&gt;Vector Tiles-&gt; Generate XYZ Tiles (MBTiles)</b>.</p> 
 <img width="700" alt="Captura de Tela 2023-08-15 às 16 38 20" src="https://github.com/Lanjal/GDataSystems/assets/18151972/b662828e-1f52-4a77-808f-7da44b7e26be"><br><br>
 <p>The MBTiles tool requests a series of parameters. Usually, they are minimum zoom of 8, maximum zoom of 16, Extent using the map canvas extent (adjust the canvas), DPI of 96 and the file name to create that must be saved it somewhere using the name <b>Basemap.mbtiles</b></p>
 <img width="700" alt="Captura de Tela 2023-08-15 às 16 40 42" src="https://github.com/Lanjal/GDataSystems/assets/18151972/6aaa9560-c8b1-4bc5-aecd-1da8fbf35f24"><br><br>
