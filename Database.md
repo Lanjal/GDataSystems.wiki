@@ -1,5 +1,5 @@
 <h1>Postgis Database</h1>
-<p>The following instructions presents a standard database and a customized version can be implemented accordingly with a Project needs. The entire system (apps, WEB, and shiny dashboard) will work integrated with the PostgreSQL-Postgis database.</p>
+<p>The following instruction presents a standard database and a customized version can be implemented accordingly with the Project needs. The entire system (apps, WEB, and shiny dashboard) will work integrated with the PostgreSQL-Postgis database.</p>
 <p>On your server create a database using the commands below. </p>
 <pre>createdb <b>gds</b>  --encoding=utf-8
 psql <b>gds</b> -c "CREATE EXTENSION postgis"</p></pre>
