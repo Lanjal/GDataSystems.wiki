@@ -12,7 +12,12 @@
 <p>Fields in pink are mandatory to have a value where sample and point must be unique and depth grater than 0. The fields in salmon are optional and fields in beige are multiple choice drop boxes.</p>
 <img width="900" alt="Captura de Tela 2023-08-16 às 12 17 33" src="https://github.com/Lanjal/GDataSystems/assets/18151972/d0d75a83-e020-4853-ac92-4f90c2e73dcf"><br><br>
 <p>After filling the fields press insert sample and a brief “Success” message will appear.</p>
-<img width="900" alt="Captura de Tela 2023-08-16 às 12 20 17" src="https://github.com/Lanjal/GDataSystems/assets/18151972/be4eb2ec-f1a4-4c2a-88b7-4a8f5ac5c62f">
+<img width="900" alt="Captura de Tela 2023-08-16 às 12 20 17" src="https://github.com/Lanjal/GDataSystems/assets/18151972/be4eb2ec-f1a4-4c2a-88b7-4a8f5ac5c62f"><br><br>
+<p>Now, touch the point presented as a green marker to get the following dialog:</p>
+<img width="900" alt="Captura de Tela 2023-08-16 às 12 24 08" src="https://github.com/Lanjal/GDataSystems/assets/18151972/61ca499a-467a-455a-aa98-a54a19161225"><br><br>
+<p>Press OK.The following form with the data that was already entered in this point will appear for editing or deletion.</p>
+<img width="900" alt="Captura de Tela 2023-08-16 às 12 25 20" src="https://github.com/Lanjal/GDataSystems/assets/18151972/8821c537-4151-4e8f-95d9-435fa523d5f3"><br><br>
+<p>Right after editing the map screen with the "Success" notification will be displayed. If you perform the deletion of the point the related marker and its data will disappear.</p>
 
 
 
