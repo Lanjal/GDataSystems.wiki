@@ -1,4 +1,17 @@
 <h1>GDS-Soil App</h1>
 <p>Each app uses OSM map tiles OSM (Open Street Map) with the programmed sampling points on it. Each collection point is converted into a marker that, when clicked, pops-up a menu particular to each app type. The menu will allow a particular form to be displayed and the data can be loaded internally into the tablet database (offline). The coordinates and elevation data are collected automatically with the tablet GPS and can be edited or adjusted if necessary. After returning from the field all the collected data can be uploaded to the main database located on a remote server using the available internet connection. The app also stores all the data internally using CSV file format as a backup. The system works exclusively using Latitude-Longitude on WGS-84 datum and all conversions is handled automatically by the app during the upload process adjusting them to the defined database datum (database SRID).</p>
 <p>After installing the App from the Google Play Store on your tablet and loading the basemaps and AOI start it by clicking on the app icon.</p>
-<img width="900" alt="Captura de Tela 2023-08-16 às 12 04 40" src="https://github.com/Lanjal/GDataSystems/assets/18151972/af472a3d-13ef-4c13-93e3-b1918a6b02a3">
+<img width="900" alt="Captura de Tela 2023-08-16 às 12 04 40" src="https://github.com/Lanjal/GDataSystems/assets/18151972/af472a3d-13ef-4c13-93e3-b1918a6b02a3"><br><br>
+<p>The database connection dialog will appear asking to fill the connection parameters. Fill all information if you are going to upload any internal data already stored in the tablet. Otherwise just select the right UTM zone, type an username and press Enter.</p>
+<img width="900" alt="Captura de Tela 2023-08-16 às 12 07 52" src="https://github.com/Lanjal/GDataSystems/assets/18151972/b77c3a84-2c12-4b55-9277-296cfe6dab7f"><br><br>
+<p>The following map screen will appear showing your current location as a yellow person or a white triangle.</p>
+<img width="900" alt="Captura de Tela 2023-08-16 às 12 09 49" src="https://github.com/Lanjal/GDataSystems/assets/18151972/25e67425-3ca4-42e3-b68d-974a37a69c17"><br><br>
+<p>The app menu is displayed by sliding your finger towards the screen centre at the tablet left border.</p>
+<img width="900" alt="Captura de Tela 2023-08-16 às 12 11 39" src="https://github.com/Lanjal/GDataSystems/assets/18151972/b1ee825d-28ff-4178-9b83-6516cf1cbdb8">
+
+
+
+
+
+
+
