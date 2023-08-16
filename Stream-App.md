@@ -11,47 +11,25 @@
 <p>Fields in pink are mandatory to have a value where sample and point must be unique and depth grater than 0. The fields in salmon are optional and fields in beige are multiple choice drop boxes.</p>
 <img width="900" alt="Captura de Tela 2023-08-16 às 14 03 04" src="https://github.com/Lanjal/GDataSystems/assets/18151972/adccb461-86a7-43a9-829e-43393a0dc558"><br><br>
 <p>After filling the fields press insert sample and a brief “Success” message will appear. For each new sampling point entered, a new marker will appear on the map screen.</p>
-<img width="1312" alt="Captura de Tela 2023-08-16 às 14 05 27" src="https://github.com/Lanjal/GDataSystems/assets/18151972/503fed5b-2ae6-4b8b-8c1d-b8c4b3e0bf02"><br><br>
+<img width="900" alt="Captura de Tela 2023-08-16 às 14 05 27" src="https://github.com/Lanjal/GDataSystems/assets/18151972/503fed5b-2ae6-4b8b-8c1d-b8c4b3e0bf02"><br><br>
 <p>Now, touch the point presented as a green marker to get the following dialog:</p>
-<img width="1311" alt="Captura de Tela 2023-08-16 às 14 07 01" src="https://github.com/Lanjal/GDataSystems/assets/18151972/85f036a5-dbf1-4958-a10b-88f598e961f1"><br><br>
+<img width="900" alt="Captura de Tela 2023-08-16 às 14 07 01" src="https://github.com/Lanjal/GDataSystems/assets/18151972/85f036a5-dbf1-4958-a10b-88f598e961f1"><br><br>
 <p>Press OK.The following form with the data that was already entered in this point will appear for editing or deletion.</p>
 <p>Right after editing the map screen with the "Success" notification will be displayed. If you perform the deletion of the point the related marker and its data will disappear.</p>
-
-
 <p>The background map can be changed to the previously loaded map using Select base map menu item.Choose a map from the options presented accordingly with your needs.</p><p>The maps can be zoomed in during the sampling process to better locate your position and to match with more precision the planned location already included on the base maps.</p>
-![Screenshot_20230816_090605_GDS-StreamSed](https://github.com/Lanjal/GDataSystems/assets/18151972/81248db7-2f24-4aad-bf06-afd86748abb6)
-<br><br>
-
+<img width="900" alt="Captura de Tela 2023-08-16 às 14 48 15" src="https://github.com/Lanjal/GDataSystems/assets/18151972/953f4454-3dee-4415-ab2a-54b0b38e5bc8"><br><br>
 <p>Base map</p>
-![Screenshot_20230802_094733_GDS-StreamSed](https://github.com/Lanjal/GDataSystems/assets/18151972/69480463-d8cb-4e87-a8b5-bb1b3dc6fbaa)
-
-<br><br>
-
-
+<img width="1183" alt="Captura de Tela 2023-08-16 às 14 49 39" src="https://github.com/Lanjal/GDataSystems/assets/18151972/6ee864c2-5866-47bd-a1d2-9b0778e047dc"><br><br>
 <p>Satellite Image map</p>
-![Screenshot_20230802_094741_GDS-StreamSed](https://github.com/Lanjal/GDataSystems/assets/18151972/395f9760-37b2-4729-94ef-168dc20ac97f)
-
-<br><br>
-
+<img width="1187" alt="Captura de Tela 2023-08-16 às 14 51 32" src="https://github.com/Lanjal/GDataSystems/assets/18151972/bc625752-1ac2-421a-b2e6-f35a6640e2cc"><br><br>
 <p>Topographic map</p>
-![Screenshot_20230802_094751_GDS-StreamSed](https://github.com/Lanjal/GDataSystems/assets/18151972/e8de9ff5-949c-48d0-b0ad-b62f040b12e4)
-
-<br><br>
-
+<img width="1184" alt="Captura de Tela 2023-08-16 às 14 54 23" src="https://github.com/Lanjal/GDataSystems/assets/18151972/75cabb2f-7579-467c-888a-97bc1d7c6f09"><br><br>
 <p>Targeting map</p>
-![Screenshot_20230802_094800_GDS-StreamSed](https://github.com/Lanjal/GDataSystems/assets/18151972/4eca809f-a7be-47b2-897f-15119911a594)
-
-><br><br>
-
+<img width="1182" alt="Captura de Tela 2023-08-16 às 14 56 18" src="https://github.com/Lanjal/GDataSystems/assets/18151972/a51267bf-79d4-4388-8ba3-d3da95c336fa"><br><br>
 <p>Geological map</p>
-![Screenshot_20230802_094812_GDS-StreamSed](https://github.com/Lanjal/GDataSystems/assets/18151972/0f9cdffb-49e7-4088-8cbd-f093612142e5)
-
-<br><br>
-
+<img width="1185" alt="Captura de Tela 2023-08-16 às 14 57 10" src="https://github.com/Lanjal/GDataSystems/assets/18151972/10fb7534-661c-4e91-93b4-c14d56f1be60"><br><br>
 <p>Geophysical map</p>
-![Screenshot_20230802_094821_GDS-StreamSed](https://github.com/Lanjal/GDataSystems/assets/18151972/fb750018-e1ea-43c7-a562-22cbeeac0f24)
-
-<br><br>
+<img width="1183" alt="Captura de Tela 2023-08-16 às 14 58 16" src="https://github.com/Lanjal/GDataSystems/assets/18151972/37519924-cb20-4a31-906a-e19ac4c5ea68"><br><br>
 
 <p>The data collected is uploaded to the server using the menu item Upload internal points to server. Prior to upload the data make sure that you have entered the correct credentials when you started the App (username, password, host, database name and SRID).</p>
 <p>The following screen message is displayed and note that automatically a CSV file is saved internally with the data collected.</p>
