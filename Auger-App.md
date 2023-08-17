@@ -1,1 +1,57 @@
 <h1>GDS-Auger App</h1>
+<p>Each app uses OSM map tiles OSM (Open Street Map) with the programmed sampling points on it. Each collection point is converted into a marker that, when clicked, pops-up a menu particular to each app type. The menu will allow a particular form to be displayed and the data can be loaded internally into the tablet database (offline). The coordinates and elevation data are collected automatically with the tablet GPS and can be edited or adjusted if necessary. After returning from the field all the collected data can be uploaded to the main database located on a remote server using the available internet connection. The app also stores all the data internally using CSV file format as a backup. The system works exclusively using Latitude-Longitude on WGS-84 datum and all conversions is handled automatically by the app during the upload process adjusting them to the defined database datum (database SRID).</p>
+<p>After installing the App from the Google Play Store on your tablet and loading the basemaps and AOI start it by clicking on the app icon.</p>
+<p>The database connection dialog will appear asking to fill the connection parameters. Fill all information if you are going to upload any internal data already stored in the tablet. Otherwise just select the right UTM zone, type an username and press Enter.</p>
+<img width="900" alt="Captura de Tela 2023-08-17 às 05 16 09" src="https://github.com/Lanjal/GDataSystems/assets/18151972/4df481ce-6169-472a-8d6d-e26478574f76"><br><br>
+<p>The following map screen will appear showing your current location as a yellow person or a white triangle.</p>
+<img width="900" alt="Captura de Tela 2023-08-17 às 05 17 39" src="https://github.com/Lanjal/GDataSystems/assets/18151972/87ff0f2d-0d58-48c8-a9dc-973141e896a7"><br><br>
+<p>The app menu is displayed by sliding your finger towards the screen centre at the tablet left border.</p>
+<img width="900" alt="Captura de Tela 2023-08-17 às 05 18 22" src="https://github.com/Lanjal/GDataSystems/assets/18151972/abadb844-227c-40e3-9c22-8bf1145f2498"><br><br>
+<p>Selecting New auger hole will bring the following form to be completed accordingly. The latitude, longitude and elevation values are extracted from the tablet GPS at the location when the menu item is pressed.</p>
+<p>Fields in pink are mandatory to have a value where hole must be unique. The fields in salmon are optional.</p>
+<img width="900" alt="Captura de Tela 2023-08-17 às 05 20 15" src="https://github.com/Lanjal/GDataSystems/assets/18151972/cfa92228-2716-49af-8bd2-8df189893e2f"><br><br>
+<p>After filling the fields press insert sample and a brief “Success” message will appear. For each new auger hole point entered, a new marker will appear on the map screen.</p>
+<img width="900" alt="Captura de Tela 2023-08-17 às 05 22 38" src="https://github.com/Lanjal/GDataSystems/assets/18151972/11e195f4-a0ad-44e5-a9f2-768ea3864acc"><br><br>
+<p>Now, touch the point presented as a green marker to get the following dialog:</p>
+
+<br><br>
+<p>Press OK.The following form with the data that was already entered in this point will appear for editing or deletion.</p>
+<p>Right after editing the map screen with the "Success" notification will be displayed. If you perform the deletion of the point the related marker and its data will disappear.</p>
+<p>The background map can be changed to the previously loaded map using Select base map menu item.Choose a map from the options presented accordingly with your needs.</p><p>The maps can be zoomed in during the sampling process to better locate your position and to match with more precision the planned location already included on the base maps.</p>
+
+<br><br>
+<p>Base map</p>
+
+<br><br>
+<p>Satellite Image map</p>
+
+<br><br>
+<p>Topographic map</p>
+
+<br><br>
+<p>Targeting map</p>
+
+<br><br>
+<p>Geological map</p>
+
+<br><br>
+<p>Geophysical map</p>
+
+<br><br>
+<p>The data collected is uploaded to the server using the menu item Upload internal points to server. Prior to upload the data make sure that you have entered the correct credentials when you started the App (username, password, host, database name and SRID).</p>
+<p>The following screen message is displayed and note that automatically a CSV file is saved internally with the data collected.</p>
+
+<br><br>
+<p>If you entered wrong credentials the following message (Connection Error) will be displayed:</p>
+
+<br><br>
+<p>If a duplicate or problem occur during the upload you will get the following message (Error Uploading Data):</p>
+<p> But, if everything goes OK, the following message will be displayed (Data Uploaded):</p>
+
+<br><br>
+<p>To clean the internal database data select Erase internal data from the menu.</p>
+
+<br><br>
+
+<p>After confirming using YES, the data will be backed-up as an internal app file and the collected data erased from the tablet.</p>
+
