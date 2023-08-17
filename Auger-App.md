@@ -13,10 +13,16 @@
 <p>After filling the fields press insert sample and a brief “Success” message will appear. For each new auger hole point entered, a new marker will appear on the map screen.</p>
 <img width="900" alt="Captura de Tela 2023-08-17 às 05 22 38" src="https://github.com/Lanjal/GDataSystems/assets/18151972/11e195f4-a0ad-44e5-a9f2-768ea3864acc"><br><br>
 <p>Now, touch the point presented as a green marker to get the following dialog:</p>
-
-<br><br>
-<p>Press OK.The following form with the data that was already entered in this point will appear for editing or deletion.</p>
+<img width="900" alt="Captura de Tela 2023-08-17 às 05 25 45" src="https://github.com/Lanjal/GDataSystems/assets/18151972/03554259-cc0a-4db2-aa3c-ccb274b62ec6"><br><br>
+<p>Select Execute Drillhole Interval and Press OK. The following form will appear:</p>
+<img width="1187" alt="Captura de Tela 2023-08-17 às 05 30 53" src="https://github.com/Lanjal/GDataSystems/assets/18151972/338ed873-bac3-412c-a3f5-4416b0b1ff0d"><br><br>
+<p>After inserting an interval the Success message will appear and the interval will update to the next meter to be described.</p>
+<p>Select Edit Header and Press OK.The following form with the data that was already entered in this location will appear for editing.</p>
+<img width="1187" alt="Captura de Tela 2023-08-17 às 05 34 39" src="https://github.com/Lanjal/GDataSystems/assets/18151972/31194f9d-4eda-468b-abea-45d29f43b7f9"><br><br>
 <p>Right after editing the map screen with the "Success" notification will be displayed. If you perform the deletion of the point the related marker and its data will disappear.</p>
+<p> The interval can also be edited by selecting the Edit Intervals option. Navigate using the arrows and edit the values pressing EDIT</p>
+<img width="1187" alt="Captura de Tela 2023-08-17 às 05 37 20" src="https://github.com/Lanjal/GDataSystems/assets/18151972/2da63ca0-6cf2-4f87-bb83-1b16613cd855"><br><br>
+
 <p>The background map can be changed to the previously loaded map using Select base map menu item.Choose a map from the options presented accordingly with your needs.</p><p>The maps can be zoomed in during the sampling process to better locate your position and to match with more precision the planned location already included on the base maps.</p>
 
 <br><br>
