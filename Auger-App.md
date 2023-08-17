@@ -37,19 +37,14 @@
 <p>Geophysical map</p>
 <img width="900" alt="Captura de Tela 2023-08-17 às 05 46 04" src="https://github.com/Lanjal/GDataSystems/assets/18151972/805d48be-64ae-4d7a-8b8d-eae2ec39d516"><br><br>
 <p>The data collected is uploaded to the server using the menu item Upload internal points to server. Prior to upload the data make sure that you have entered the correct credentials when you started the App (username, password, host, database name and SRID).</p>
-<p>The following screen message is displayed and note that automatically a CSV file is saved internally with the data collected.</p>
-
-<br><br>
+<p>The following screen message is displayed and note that automatically two CSV files are saved internally with the data collected (header and intervals).</p>
+<img width="900" alt="Captura de Tela 2023-08-17 às 05 49 24" src="https://github.com/Lanjal/GDataSystems/assets/18151972/a312ed01-503e-45b8-b685-bc6d80eb0a09"><br><br>
 <p>If you entered wrong credentials the following message (Connection Error) will be displayed:</p>
-
-<br><br>
+<img width="900" alt="Captura de Tela 2023-08-17 às 05 50 12" src="https://github.com/Lanjal/GDataSystems/assets/18151972/57bd648e-e876-43fd-8d27-029fceac5105"><br><br>
 <p>If a duplicate or problem occur during the upload you will get the following message (Error Uploading Data):</p>
 <p> But, if everything goes OK, the following message will be displayed (Data Uploaded):</p>
-
-<br><br>
+<img width="900" alt="Captura de Tela 2023-08-17 às 05 51 05" src="https://github.com/Lanjal/GDataSystems/assets/18151972/d65623e0-62c7-49ff-bff1-eae174d06f1b"><br><br>
 <p>To clean the internal database data select Erase internal data from the menu.</p>
-
-<br><br>
-
+<img width="900" alt="Captura de Tela 2023-08-17 às 05 51 54" src="https://github.com/Lanjal/GDataSystems/assets/18151972/88a4ae19-24f6-4b5f-b96a-9a222053e763"><br><br>
 <p>After confirming using YES, the data will be backed-up as an internal app file and the collected data erased from the tablet.</p>
 
