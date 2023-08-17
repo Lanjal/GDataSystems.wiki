@@ -8,7 +8,7 @@
 <p>The app menu is displayed by sliding your finger towards the screen centre at the tablet left border.</p>
 <img width="900" alt="Captura de Tela 2023-08-16 às 14 04 04" src="https://github.com/Lanjal/GDataSystems/assets/18151972/1614007c-f531-41be-9adb-5c24909ba9ef"><br><br>
 <p>Selecting New sampling point will bring the following form to be completed accordingly. The latitude, longitude and elevation values are extracted from the tablet GPS at the location when the menu item is pressed.</p>
-<p>Fields in pink are mandatory to have a value where sample and point must be unique and depth grater than 0. The fields in salmon are optional and fields in beige are multiple choice drop boxes.</p>
+<p>Fields in pink are mandatory to have a value where sample and point must be unique. The fields in salmon are optional and fields in beige are multiple choice drop boxes.</p>
 <img width="900" alt="Captura de Tela 2023-08-16 às 14 03 04" src="https://github.com/Lanjal/GDataSystems/assets/18151972/adccb461-86a7-43a9-829e-43393a0dc558"><br><br>
 <p>After filling the fields press insert sample and a brief “Success” message will appear. For each new sampling point entered, a new marker will appear on the map screen.</p>
 <img width="900" alt="Captura de Tela 2023-08-16 às 14 05 27" src="https://github.com/Lanjal/GDataSystems/assets/18151972/503fed5b-2ae6-4b8b-8c1d-b8c4b3e0bf02"><br><br>
