@@ -188,19 +188,6 @@ INSERT INTO lookup VALUES('magnetism',1,'NONE');
 INSERT INTO lookup VALUES('magnetism',2,'WEAK');
 INSERT INTO lookup VALUES('magnetism',3,'MODERATE');
 INSERT INTO lookup VALUES('magnetism',4,'STRONG');
-INSERT INTO lookup VALUES('rego',1,'Pedolith');
-INSERT INTO lookup VALUES('rego',2,'Upper Pedolith');
-INSERT INTO lookup VALUES('rego',3,'Upper-Medium Pedolith');
-INSERT INTO lookup VALUES('rego',4,'Medium Pedolith');
-INSERT INTO lookup VALUES('rego',5,'Medium-Lower Pedolith');
-INSERT INTO lookup VALUES('rego',6,'Lower Pedolith');
-INSERT INTO lookup VALUES('rego',7,'Lower Pedolith Upper Saprolith');
-INSERT INTO lookup VALUES('rego',8,'Upper Saprolith');
-INSERT INTO lookup VALUES('rego',9,'Upper Saprolith-Saprolith');
-INSERT INTO lookup VALUES('rego',10,'Saprolith');
-INSERT INTO lookup VALUES('rego',11,'Saprock');
-INSERT INTO lookup VALUES('rego',12,'Fresh Rock');
-INSERT INTO lookup VALUES('rego',13,'Organic Soil');
  
 GRANT SELECT ON lookup TO gdatasystems;
 
