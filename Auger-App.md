@@ -15,35 +15,27 @@
 <p>Now, touch the point presented as a green marker to get the following dialog:</p>
 <img width="900" alt="Captura de Tela 2023-08-17 às 05 25 45" src="https://github.com/Lanjal/GDataSystems/assets/18151972/03554259-cc0a-4db2-aa3c-ccb274b62ec6"><br><br>
 <p>Select Execute Drillhole Interval and Press OK. The following form will appear:</p>
-<img width="1187" alt="Captura de Tela 2023-08-17 às 05 30 53" src="https://github.com/Lanjal/GDataSystems/assets/18151972/338ed873-bac3-412c-a3f5-4416b0b1ff0d"><br><br>
+<img width="900" alt="Captura de Tela 2023-08-17 às 05 30 53" src="https://github.com/Lanjal/GDataSystems/assets/18151972/338ed873-bac3-412c-a3f5-4416b0b1ff0d"><br><br>
 <p>After inserting an interval the Success message will appear and the interval will update to the next meter to be described.</p>
 <p>Select Edit Header and Press OK.The following form with the data that was already entered in this location will appear for editing.</p>
-<img width="1187" alt="Captura de Tela 2023-08-17 às 05 34 39" src="https://github.com/Lanjal/GDataSystems/assets/18151972/31194f9d-4eda-468b-abea-45d29f43b7f9"><br><br>
+<img width="900" alt="Captura de Tela 2023-08-17 às 05 34 39" src="https://github.com/Lanjal/GDataSystems/assets/18151972/31194f9d-4eda-468b-abea-45d29f43b7f9"><br><br>
 <p>Right after editing the map screen with the "Success" notification will be displayed. If you perform the deletion of the point the related marker and its data will disappear.</p>
 <p> The interval can also be edited by selecting the Edit Intervals option. Navigate using the arrows and edit the values pressing EDIT</p>
-<img width="1187" alt="Captura de Tela 2023-08-17 às 05 37 20" src="https://github.com/Lanjal/GDataSystems/assets/18151972/2da63ca0-6cf2-4f87-bb83-1b16613cd855"><br><br>
-
+<img width="900" alt="Captura de Tela 2023-08-17 às 05 37 20" src="https://github.com/Lanjal/GDataSystems/assets/18151972/2da63ca0-6cf2-4f87-bb83-1b16613cd855"><br><br>
 <p>The background map can be changed to the previously loaded map using Select base map menu item.Choose a map from the options presented accordingly with your needs.</p><p>The maps can be zoomed in during the sampling process to better locate your position and to match with more precision the planned location already included on the base maps.</p>
-
-<br><br>
+<img width="900" alt="Captura de Tela 2023-08-17 às 05 41 35" src="https://github.com/Lanjal/GDataSystems/assets/18151972/8806b1c0-d513-4632-a66e-f077d1e157e3"><br><br>
 <p>Base map</p>
-
-<br><br>
+<img width="900" alt="Captura de Tela 2023-08-17 às 05 42 16" src="https://github.com/Lanjal/GDataSystems/assets/18151972/629e790d-115b-40af-9402-6a3f11608033"><br><br>
 <p>Satellite Image map</p>
-
-<br><br>
+<img width="900" alt="Captura de Tela 2023-08-17 às 05 43 22" src="https://github.com/Lanjal/GDataSystems/assets/18151972/5bb75bf4-f0cd-4df8-9398-b60cb0004b5e"><br><br>
 <p>Topographic map</p>
-
-<br><br>
+<img width="900" alt="Captura de Tela 2023-08-17 às 05 44 08" src="https://github.com/Lanjal/GDataSystems/assets/18151972/b849d9fe-776a-4ea7-8cb1-47155a2f3456"><br><br>
 <p>Targeting map</p>
-
-<br><br>
+<img width="900" alt="Captura de Tela 2023-08-17 às 05 44 41" src="https://github.com/Lanjal/GDataSystems/assets/18151972/31dd8eaa-a331-4bcd-b822-ba15adf86075"><br><br>
 <p>Geological map</p>
-
-<br><br>
+<img width="900" alt="Captura de Tela 2023-08-17 às 05 45 23" src="https://github.com/Lanjal/GDataSystems/assets/18151972/1c302c6c-ad4d-4778-9852-1d9d0b09e286"><br><br>
 <p>Geophysical map</p>
-
-<br><br>
+<img width="900" alt="Captura de Tela 2023-08-17 às 05 46 04" src="https://github.com/Lanjal/GDataSystems/assets/18151972/805d48be-64ae-4d7a-8b8d-eae2ec39d516"><br><br>
 <p>The data collected is uploaded to the server using the menu item Upload internal points to server. Prior to upload the data make sure that you have entered the correct credentials when you started the App (username, password, host, database name and SRID).</p>
 <p>The following screen message is displayed and note that automatically a CSV file is saved internally with the data collected.</p>
 
