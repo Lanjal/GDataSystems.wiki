@@ -119,9 +119,9 @@ UNIQUE(drillhole,sample,_from)
 
 
 CREATE TABLE geopoint (
-   id         serial,   
-   project    varchar(50), 
-   target     varchar(50), 
+   id         serial,
+   project    varchar(50),
+   target     varchar(50),
    ptgeo      varchar(100) NOT NULL UNIQUE,
    utme       numeric(15,7) NOT NULL,
    utmn       numeric(15,7) NOT NULL,
@@ -135,8 +135,8 @@ CREATE TABLE geopoint (
    lithology  varchar(200),
    descr      text,
    lithocode  varchar(15),
-   resp 	  varchar(50), 
-   _date      date,                  
+   resp 	  varchar(50),
+   _date      date,
    tstp       timestamp NOT NULL DEFAULT now(),
    who        varchar(50)  NOT NULL
 );
@@ -144,7 +144,7 @@ CREATE TABLE geopoint (
 
 
 CREATE TABLE rock (
-   id           serial,   
+   id           serial,
    ptgeo        varchar(100) NOT NULL,
    sample       varchar(100) UNIQUE,
    duplicate    varchar(100),
@@ -156,15 +156,15 @@ CREATE TABLE rock (
    litho 	    varchar(100),
    descr 	    text,
    magnetism    varchar(100),
-   resp 	    varchar(50),              
-   obs          text,  
-   sampled      boolean,  
+   resp 	    varchar(50),
+   obs          text,
+   sampled      boolean,
    tstp         timestamp NOT NULL DEFAULT now(),
    who          varchar(50)  NOT NULL
 );
 
 CREATE TABLE geoptadd (
-   id           serial,   
+   id           serial,
    ptgeo        varchar(100) NOT NULL UNIQUE,
    type3	    varchar(50),
 --type 	Mineralization, alteration, structural
@@ -180,7 +180,7 @@ CREATE TABLE geoptadd (
    dipdir       numeric(6,2),
    type1        varchar(50),
    type2        varchar(50),
-   resp 	    varchar(50),                
+   resp 	    varchar(50),
    tstp         timestamp NOT NULL DEFAULT now(),
    who          varchar(50)  NOT NULL
 );
@@ -203,126 +203,126 @@ GRANT SELECT,UPDATE ON geoptadd_id_seq TO gdatasystems;
 
 CREATE TABLE lookup (
 field 	varchar(100),
-code 	      integer, 
+code 	      integer,
 text1 	varchar(200),
 UNIQUE(field,code)
 ); 
-INSERT INTO lookup VALUES('type0',1,'ORIGINAL');        
-INSERT INTO lookup VALUES('type0',2,'QAQC');        
-INSERT INTO lookup VALUES('status',0,'LOCATION');        
-INSERT INTO lookup VALUES('status',1,'EXECUTING');        
-INSERT INTO lookup VALUES('status',2,'HALTED');        
-INSERT INTO lookup VALUES('status',3,'CONCLUDED');        
-INSERT INTO lookup VALUES('status',4,'CANCELED');        
-INSERT INTO lookup VALUES('stpat',0,'OTHER');        
-INSERT INTO lookup VALUES('stpat',1,'FRESH ROCK');        
-INSERT INTO lookup VALUES('stpat',2,'WATER TABLE');        
-INSERT INTO lookup VALUES('stpat',3,'DEPTH');        
+INSERT INTO lookup VALUES('type0',1,'ORIGINAL');
+INSERT INTO lookup VALUES('type0',2,'QAQC');
+INSERT INTO lookup VALUES('status',0,'LOCATION');
+INSERT INTO lookup VALUES('status',1,'EXECUTING');
+INSERT INTO lookup VALUES('status',2,'HALTED');
+INSERT INTO lookup VALUES('status',3,'CONCLUDED');
+INSERT INTO lookup VALUES('status',4,'CANCELED');
+INSERT INTO lookup VALUES('stpat',0,'OTHER');
+INSERT INTO lookup VALUES('stpat',1,'FRESH ROCK');
+INSERT INTO lookup VALUES('stpat',2,'WATER TABLE');
+INSERT INTO lookup VALUES('stpat',3,'DEPTH');
 INSERT INTO lookup VALUES('ns',1,'S');
 INSERT INTO lookup VALUES('ns',2,'N');
-INSERT INTO lookup VALUES('prfltype',1,'HOR. B');        
-INSERT INTO lookup VALUES('prfltype',2,'HOR. A');        
-INSERT INTO lookup VALUES('prfltype',3,'REGOLITH');        
-INSERT INTO lookup VALUES('sampletype',1,'GRID');        
-INSERT INTO lookup VALUES('sampletype',2,'PUNCTUAL');        
-INSERT INTO lookup VALUES('granul',1,'CLAY');        
-INSERT INTO lookup VALUES('granul',2,'SILT');        
-INSERT INTO lookup VALUES('granul',3,'SAND');        
-INSERT INTO lookup VALUES('granul',4,'PEBBLE');        
-INSERT INTO lookup VALUES('granul',5,'GRAVEL');        
-INSERT INTO lookup VALUES('morpho',1,'FLATLAND');        
-INSERT INTO lookup VALUES('morpho',2,'PLATEAU');        
-INSERT INTO lookup VALUES('morpho',3,'VALE');        
-INSERT INTO lookup VALUES('morpho',4,'SLOPE');        
-INSERT INTO lookup VALUES('fragments',1,'NONE');        
-INSERT INTO lookup VALUES('fragments',2,'LITTLE');        
-INSERT INTO lookup VALUES('fragments',3,'MEDIUM');        
-INSERT INTO lookup VALUES('fragments',4,'ABUNDANT');               
-INSERT INTO lookup VALUES('colour',1,'WHITE');        
-INSERT INTO lookup VALUES('colour',2,'BEIGE');         
-INSERT INTO lookup VALUES('colour',3,'YELLOW');        
-INSERT INTO lookup VALUES('colour',4,'ORANGE');        
-INSERT INTO lookup VALUES('colour',5,'GREEN');        
-INSERT INTO lookup VALUES('colour',6,'GREENISH');        
-INSERT INTO lookup VALUES('colour',7,'REDISH');         
-INSERT INTO lookup VALUES('colour',8,'RED');        
-INSERT INTO lookup VALUES('colour',9,'BROWN');        
-INSERT INTO lookup VALUES('colour',10,'DARK GRAY');        
-INSERT INTO lookup VALUES('colour',11,'GRAY');        
-INSERT INTO lookup VALUES('colour',12,'LIGHT GRAY');        
-INSERT INTO lookup VALUES('colour',13,'BLACK');        
-INSERT INTO lookup VALUES('Vegetation',1,'N.A.');        
-INSERT INTO lookup VALUES('Vegetation',2,'GRASSLAND');        
-INSERT INTO lookup VALUES('Vegetation',3,'SAVANNA');        
-INSERT INTO lookup VALUES('Vegetation',4,'WOODLAND');        
-INSERT INTO lookup VALUES('Vegetation',5,'JUNGLE');        
-INSERT INTO lookup VALUES('Vegetation',6,'RIPARIAN FORREST');        
-INSERT INTO lookup VALUES('Vegetation',7,'BOREAL FORREST');        
-INSERT INTO lookup VALUES('Vegetation',8,'TUNDRA');        
-INSERT INTO lookup VALUES('Vegetation',9,'DESERT'); 
-INSERT INTO lookup VALUES('sampletype2',1,'OUTCROP');        
-INSERT INTO lookup VALUES('sampletype2',2,'GRAB');        
-INSERT INTO lookup VALUES('sampletype2',3,'CHIP ROCK');        
-INSERT INTO lookup VALUES('outcrop',1,'OUTCROP');        
-INSERT INTO lookup VALUES('outcrop',2,'SUB-OUTCROP');        
-INSERT INTO lookup VALUES('outcrop',3,'BLOCK');        
-INSERT INTO lookup VALUES('alteration',1,'NONE');        
-INSERT INTO lookup VALUES('alteration',2,'POTASSIC');        
-INSERT INTO lookup VALUES('alteration',3,'PHYLLIC/SERICITIC');       
-INSERT INTO lookup VALUES('alteration',4,'PROPYLITIC');        
-INSERT INTO lookup VALUES('alteration',5,'ARGILIC');        
-INSERT INTO lookup VALUES('alteration',6,'CHLORITIC');        
-INSERT INTO lookup VALUES('alteration',7,'SILICATION');        
-INSERT INTO lookup VALUES('alteration',8,'SILICIFICATION');        
-INSERT INTO lookup VALUES('alteration',9,'CARBONATIZATION');        
-INSERT INTO lookup VALUES('alteration',10,'GREISENIZATION');           
-INSERT INTO lookup VALUES('alteration',11,'HEMATIZATION');        
-INSERT INTO lookup VALUES('mineralztn',1,'NONE');        
-INSERT INTO lookup VALUES('mineralztn',2,'WEAK');        
-INSERT INTO lookup VALUES('mineralztn',3,'MODERATE');        
-INSERT INTO lookup VALUES('mineralztn',4,'STRONG');        
-INSERT INTO lookup VALUES('magnetism',1,'NONE');        
-INSERT INTO lookup VALUES('magnetism',2,'WEAK');        
-INSERT INTO lookup VALUES('magnetism',3,'MODERATE');        
-INSERT INTO lookup VALUES('magnetism',4,'STRONG');        
-INSERT INTO lookup VALUES('type3',1,'MINERALIZATION');        
-INSERT INTO lookup VALUES('type3',2,'ALTERATION');        
-INSERT INTO lookup VALUES('type3',3,'STRUCTURAL');        
-INSERT INTO lookup VALUES('rank',1,'1');       
-INSERT INTO lookup VALUES('rank',2,'2');       
-INSERT INTO lookup VALUES('rank',3,'3');       
-INSERT INTO lookup VALUES('type1',1,'N.A.');        
-INSERT INTO lookup VALUES('type1',2,'S0');        
-INSERT INTO lookup VALUES('type1',3,'SN');        
-INSERT INTO lookup VALUES('type1',4,'SN+1');        
-INSERT INTO lookup VALUES('type1',5,'SN+2');        
-INSERT INTO lookup VALUES('type1',6,'SN-1');       
-INSERT INTO lookup VALUES('type1',7,'SN-2');        
-INSERT INTO lookup VALUES('type1',8,'SC');        
-INSERT INTO lookup VALUES('type1',9,'FRACTURE');        
-INSERT INTO lookup VALUES('type1',10,'DIKE');        
-INSERT INTO lookup VALUES('type1',11,'VEIN');        
-INSERT INTO lookup VALUES('type1',12,'LINEATION');        
-INSERT INTO lookup VALUES('type1',13,'FAULT');        
-INSERT INTO lookup VALUES('type1',14,'FOLD AXIS');        
-INSERT INTO lookup VALUES('type2',1,'N.A.');       
-INSERT INTO lookup VALUES('type2',2,'NORMAL FAULT');       
-INSERT INTO lookup VALUES('type2',3,'REVERSE FAULT');       
-INSERT INTO lookup VALUES('type2',4,'STRIKE-SLIP FAULT');       
-INSERT INTO lookup VALUES('type2',5,'OBLIQUE FAULT');       
-INSERT INTO lookup VALUES('type2',6,'THRUST FAULT');       
-INSERT INTO lookup VALUES('type2',7,'MINERAL LINEATION');       
-INSERT INTO lookup VALUES('type2',8,'GRAIN LINEATION');        
-INSERT INTO lookup VALUES('type2',9,'PLATELET LINEATION');       
-INSERT INTO lookup VALUES('type2',10,'CRENULATION LINEATION');       
-INSERT INTO lookup VALUES('type2',11,'INTERSECTION LINEATION');       
-INSERT INTO lookup VALUES('type2',12,'OPEN FRACTURE');       
-INSERT INTO lookup VALUES('type2',13,'CLOSED FRACTURE');       
-INSERT INTO lookup VALUES('type2',14,'FILLED FRACTURE');       
-INSERT INTO lookup VALUES('intensity',1,'N.A.');       
-INSERT INTO lookup VALUES('intensity',2,'WEAK');        
-INSERT INTO lookup VALUES('intensity',3,'MODERATE');        
-INSERT INTO lookup VALUES('intensity',4,'STRONG'); 
+INSERT INTO lookup VALUES('prfltype',1,'HOR. B');
+INSERT INTO lookup VALUES('prfltype',2,'HOR. A');
+INSERT INTO lookup VALUES('prfltype',3,'REGOLITH');
+INSERT INTO lookup VALUES('sampletype',1,'GRID');
+INSERT INTO lookup VALUES('sampletype',2,'PUNCTUAL');
+INSERT INTO lookup VALUES('granul',1,'CLAY');
+INSERT INTO lookup VALUES('granul',2,'SILT');
+INSERT INTO lookup VALUES('granul',3,'SAND');
+INSERT INTO lookup VALUES('granul',4,'PEBBLE');
+INSERT INTO lookup VALUES('granul',5,'GRAVEL');
+INSERT INTO lookup VALUES('morpho',1,'FLATLAND');
+INSERT INTO lookup VALUES('morpho',2,'PLATEAU');
+INSERT INTO lookup VALUES('morpho',3,'VALE');
+INSERT INTO lookup VALUES('morpho',4,'SLOPE');
+INSERT INTO lookup VALUES('fragments',1,'NONE');
+INSERT INTO lookup VALUES('fragments',2,'LITTLE');
+INSERT INTO lookup VALUES('fragments',3,'MEDIUM');
+INSERT INTO lookup VALUES('fragments',4,'ABUNDANT');
+INSERT INTO lookup VALUES('colour',1,'WHITE');
+INSERT INTO lookup VALUES('colour',2,'BEIGE');
+INSERT INTO lookup VALUES('colour',3,'YELLOW');
+INSERT INTO lookup VALUES('colour',4,'ORANGE');
+INSERT INTO lookup VALUES('colour',5,'GREEN');
+INSERT INTO lookup VALUES('colour',6,'GREENISH');
+INSERT INTO lookup VALUES('colour',7,'REDISH');
+INSERT INTO lookup VALUES('colour',8,'RED');
+INSERT INTO lookup VALUES('colour',9,'BROWN');
+INSERT INTO lookup VALUES('colour',10,'DARK GRAY');
+INSERT INTO lookup VALUES('colour',11,'GRAY');
+INSERT INTO lookup VALUES('colour',12,'LIGHT GRAY');
+INSERT INTO lookup VALUES('colour',13,'BLACK');
+INSERT INTO lookup VALUES('Vegetation',1,'N.A.');
+INSERT INTO lookup VALUES('Vegetation',2,'GRASSLAND');
+INSERT INTO lookup VALUES('Vegetation',3,'SAVANNA');
+INSERT INTO lookup VALUES('Vegetation',4,'WOODLAND');
+INSERT INTO lookup VALUES('Vegetation',5,'JUNGLE');
+INSERT INTO lookup VALUES('Vegetation',6,'RIPARIAN FORREST');
+INSERT INTO lookup VALUES('Vegetation',7,'BOREAL FORREST');
+INSERT INTO lookup VALUES('Vegetation',8,'TUNDRA');
+INSERT INTO lookup VALUES('Vegetation',9,'DESERT');
+INSERT INTO lookup VALUES('sampletype2',1,'OUTCROP');
+INSERT INTO lookup VALUES('sampletype2',2,'GRAB');
+INSERT INTO lookup VALUES('sampletype2',3,'CHIP ROCK');
+INSERT INTO lookup VALUES('outcrop',1,'OUTCROP');
+INSERT INTO lookup VALUES('outcrop',2,'SUB-OUTCROP');
+INSERT INTO lookup VALUES('outcrop',3,'BLOCK');
+INSERT INTO lookup VALUES('alteration',1,'NONE');
+INSERT INTO lookup VALUES('alteration',2,'POTASSIC');
+INSERT INTO lookup VALUES('alteration',3,'PHYLLIC/SERICITIC');
+INSERT INTO lookup VALUES('alteration',4,'PROPYLITIC');
+INSERT INTO lookup VALUES('alteration',5,'ARGILIC');
+INSERT INTO lookup VALUES('alteration',6,'CHLORITIC');
+INSERT INTO lookup VALUES('alteration',7,'SILICATION');
+INSERT INTO lookup VALUES('alteration',8,'SILICIFICATION');
+INSERT INTO lookup VALUES('alteration',9,'CARBONATIZATION');
+INSERT INTO lookup VALUES('alteration',10,'GREISENIZATION');
+INSERT INTO lookup VALUES('alteration',11,'HEMATIZATION');
+INSERT INTO lookup VALUES('mineralztn',1,'NONE');
+INSERT INTO lookup VALUES('mineralztn',2,'WEAK');
+INSERT INTO lookup VALUES('mineralztn',3,'MODERATE');
+INSERT INTO lookup VALUES('mineralztn',4,'STRONG');
+INSERT INTO lookup VALUES('magnetism',1,'NONE');
+INSERT INTO lookup VALUES('magnetism',2,'WEAK');
+INSERT INTO lookup VALUES('magnetism',3,'MODERATE');
+INSERT INTO lookup VALUES('magnetism',4,'STRONG');
+INSERT INTO lookup VALUES('type3',1,'MINERALIZATION');
+INSERT INTO lookup VALUES('type3',2,'ALTERATION');
+INSERT INTO lookup VALUES('type3',3,'STRUCTURAL');
+INSERT INTO lookup VALUES('rank',1,'1');
+INSERT INTO lookup VALUES('rank',2,'2');
+INSERT INTO lookup VALUES('rank',3,'3');
+INSERT INTO lookup VALUES('type1',1,'N.A.');
+INSERT INTO lookup VALUES('type1',2,'S0');
+INSERT INTO lookup VALUES('type1',3,'SN');
+INSERT INTO lookup VALUES('type1',4,'SN+1');
+INSERT INTO lookup VALUES('type1',5,'SN+2');
+INSERT INTO lookup VALUES('type1',6,'SN-1');
+INSERT INTO lookup VALUES('type1',7,'SN-2');
+INSERT INTO lookup VALUES('type1',8,'SC');
+INSERT INTO lookup VALUES('type1',9,'FRACTURE');
+INSERT INTO lookup VALUES('type1',10,'DIKE');
+INSERT INTO lookup VALUES('type1',11,'VEIN');
+INSERT INTO lookup VALUES('type1',12,'LINEATION');
+INSERT INTO lookup VALUES('type1',13,'FAULT');
+INSERT INTO lookup VALUES('type1',14,'FOLD AXIS');
+INSERT INTO lookup VALUES('type2',1,'N.A.');
+INSERT INTO lookup VALUES('type2',2,'NORMAL FAULT');
+INSERT INTO lookup VALUES('type2',3,'REVERSE FAULT');
+INSERT INTO lookup VALUES('type2',4,'STRIKE-SLIP FAULT');
+INSERT INTO lookup VALUES('type2',5,'OBLIQUE FAULT');
+INSERT INTO lookup VALUES('type2',6,'THRUST FAULT');
+INSERT INTO lookup VALUES('type2',7,'MINERAL LINEATION');
+INSERT INTO lookup VALUES('type2',8,'GRAIN LINEATION');
+INSERT INTO lookup VALUES('type2',9,'PLATELET LINEATION');
+INSERT INTO lookup VALUES('type2',10,'CRENULATION LINEATION');
+INSERT INTO lookup VALUES('type2',11,'INTERSECTION LINEATION');
+INSERT INTO lookup VALUES('type2',12,'OPEN FRACTURE');
+INSERT INTO lookup VALUES('type2',13,'CLOSED FRACTURE');
+INSERT INTO lookup VALUES('type2',14,'FILLED FRACTURE');
+INSERT INTO lookup VALUES('intensity',1,'N.A.');
+INSERT INTO lookup VALUES('intensity',2,'WEAK');
+INSERT INTO lookup VALUES('intensity',3,'MODERATE');
+INSERT INTO lookup VALUES('intensity',4,'STRONG');
 INSERT INTO lookup VALUES('mineral',1,'Abelsonite');
 INSERT INTO lookup VALUES('mineral',2,'Abenakiite-(Ce)');
 INSERT INTO lookup VALUES('mineral',3,'Abernathyite');
