@@ -1616,6 +1616,6 @@ INSERT INTO pal (pal_code,r,g,b) VALUES('PDLIT',108,166,214);
 INSERT INTO litho VALUES('lithocode',1,'SPRLT','C Horizon');
 INSERT INTO pal (pal_code,r,g,b) VALUES('SPRLT',228,184,74);
 INSERT INTO litho VALUES('lithocode',1,'SPRCK','Saprock');
-INSERT INTO pal (pal_code,r,g,b) VALUES('SPRCK',250,115,14);
+INSERT INTO pal (pal_code,r,g,b) VALUES('SPRCK',250,115,14);</pre>
 
 <p><b>gds</b>, <b>secret</b> and <b>gdatasystems</b> are respectively the database name, password and user that are used as the system connection parameters for apps, QGiS and dashboard (<u><b>REPLACE THEM PROPERLY</b></u>). The Postgis database server IP address or domain name (Host) is also necessary to make the connections.</p>
