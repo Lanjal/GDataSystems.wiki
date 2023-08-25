@@ -9,4 +9,5 @@
 <a href="https://github.com/Lanjal/GDataSystems/wiki/basemaps">Base Maps</a><br>
 <a href="https://github.com/Lanjal/GDataSystems/wiki/Soil-App">GDS-Soil App</a><br>
 <a href="https://github.com/Lanjal/GDataSystems/wiki/Stream-App">GDS-StreamSed App</a><br>
-<a href="https://github.com/Lanjal/GDataSystems/wiki/Auger-App">GDS-Auger App</a>
+<a href="https://github.com/Lanjal/GDataSystems/wiki/Auger-App">GDS-Auger App</a><br>
+<a href="https://github.com/Lanjal/GDataSystems/wiki/GeoMap">GDS-GeoMap App</a>
