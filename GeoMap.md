@@ -9,4 +9,9 @@
 <p>Selecting New geological point will bring the following form to be completed accordingly. The latitude, longitude and elevation values are extracted from the tablet GPS at the location when the menu item is pressed.</p>
 <p>Fields in pink are mandatory to have a value where hole must be unique. The fields in salmon are optional. Fields in beige are selection fields.</p>
 <img width="1312" alt="Captura de Tela 2023-08-26 às 04 14 27" src="https://github.com/Lanjal/GDataSystems/assets/18151972/780be7f3-3bdd-4bf7-bb85-695ba2bd202d">
+<p>After filling the fields press insert sample and a brief “Success” message will appear. For each new geological point entered, a new marker will appear on the map screen.</p>
+<p>Now, touch the point presented as a green marker to get the following dialog:</p>
+<img width="1311" alt="Captura de Tela 2023-08-26 às 04 17 47" src="https://github.com/Lanjal/GDataSystems/assets/18151972/c46105a3-8d6d-4928-a7cd-93edf586ee10">
+
+
 
