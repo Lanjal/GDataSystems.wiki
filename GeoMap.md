@@ -3,5 +3,6 @@
 <p>After installing the App from the Google Play Store on your tablet and loading the basemaps and AOI start it by clicking on the app icon.</p>
 <p>The database connection dialog will appear asking to fill the connection parameters. Fill all information if you are going to upload any internal data already stored in the tablet. Otherwise just select the right UTM zone, type an username and press Enter.</p>
 <img width="1185" alt="Captura de Tela 2023-08-26 às 04 07 20" src="https://github.com/Lanjal/GDataSystems/assets/18151972/7b64d773-f971-4f90-9529-ad501fb34c0a">
+<p>A map screen will appear showing your current location as a yellow person or a white triangle.</p>
 <p>The app menu is displayed by sliding your finger towards the screen centre at the tablet left border.</p>
 <img width="1314" alt="Captura de Tela 2023-08-26 às 04 09 09" src="https://github.com/Lanjal/GDataSystems/assets/18151972/65227e55-d536-4333-9733-2e313f454327">
