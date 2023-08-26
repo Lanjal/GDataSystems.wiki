@@ -12,6 +12,12 @@
 <p>After filling the fields press insert sample and a brief “Success” message will appear. For each new geological point entered, a new marker will appear on the map screen.</p>
 <p>Now, touch the point presented as a green marker to get the following dialog:</p>
 <img width="1311" alt="Captura de Tela 2023-08-26 às 04 17 47" src="https://github.com/Lanjal/GDataSystems/assets/18151972/c46105a3-8d6d-4928-a7cd-93edf586ee10">
+<p>Select Enter Rock Sample and Press OK. The following form will appear:</p>
+<img width="1313" alt="Captura de Tela 2023-08-26 às 04 28 34" src="https://github.com/Lanjal/GDataSystems/assets/18151972/1ed9d1dc-7fc3-4d85-82d0-e9e716593a30">
+<p>Select Enter Additional Data and Press OK. The following form will appear:</p>
+<img width="1313" alt="Captura de Tela 2023-08-26 às 04 29 54" src="https://github.com/Lanjal/GDataSystems/assets/18151972/e26d32c7-da9f-48d2-bb62-92ba6c6626fb">
+
+<p> Use Edit Rock Sample or Edit Additional Data to edit the data already entered.</p>
 
 
 
