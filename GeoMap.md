@@ -16,8 +16,15 @@
 <img width="1313" alt="Captura de Tela 2023-08-26 às 04 28 34" src="https://github.com/Lanjal/GDataSystems/assets/18151972/1ed9d1dc-7fc3-4d85-82d0-e9e716593a30">
 <p>Select Enter Additional Data and Press OK. The following form will appear:</p>
 <img width="1313" alt="Captura de Tela 2023-08-26 às 04 29 54" src="https://github.com/Lanjal/GDataSystems/assets/18151972/e26d32c7-da9f-48d2-bb62-92ba6c6626fb">
-
 <p> Use Edit Rock Sample or Edit Additional Data to edit the data already entered.</p>
-
-
+<p>The background map can be changed to the previously loaded map using Select base map menu item.Choose a map from the options presented accordingly with your needs.</p><p>The maps can be zoomed in during the mapping process to better locate your position and to match with more precision the planned location.</p>
+<p>The data collected is uploaded to the server using the menu item Upload internal points to server. Prior to upload the data make sure that you have entered the correct credentials when you started the App (username, password, host, database name and SRID).</p>
+<p>The following screen message is displayed and note that automatically three CSV files are saved internally with the data collected (geopoint, sample and additional).</p>
+<img width="1313" alt="Captura de Tela 2023-08-26 às 04 34 35" src="https://github.com/Lanjal/GDataSystems/assets/18151972/e91c6691-52e0-4e14-85b3-4b81b4557675">
+<p>If you entered wrong credentials a message  will be displayed:</p>
+<p><b>Connection Error</b></p>
+<p>If a duplicate or problem occur during the upload you will get the following message :</p>
+<p><b>Error Uploading Data</p></b>
+<p> But, if everything goes OK, the following message will be displayed:</p>
+<p><b>Data Uploaded</p></b>
 
