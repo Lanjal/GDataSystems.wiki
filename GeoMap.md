@@ -6,3 +6,7 @@
 <p>A map screen will appear showing your current location as a yellow person or a white triangle.</p>
 <p>The app menu is displayed by sliding your finger towards the screen centre at the tablet left border.</p>
 <img width="1314" alt="Captura de Tela 2023-08-26 às 04 09 09" src="https://github.com/Lanjal/GDataSystems/assets/18151972/65227e55-d536-4333-9733-2e313f454327">
+<p>Selecting New geological point will bring the following form to be completed accordingly. The latitude, longitude and elevation values are extracted from the tablet GPS at the location when the menu item is pressed.</p>
+<p>Fields in pink are mandatory to have a value where hole must be unique. The fields in salmon are optional. Fields in beige are selection fields.</p>
+<img width="1312" alt="Captura de Tela 2023-08-26 às 04 14 27" src="https://github.com/Lanjal/GDataSystems/assets/18151972/780be7f3-3bdd-4bf7-bb85-695ba2bd202d">
+
