@@ -1163,7 +1163,7 @@ CREATE FUNCTION getloo1(fi character varying, _id integer) RETURNS text
 	 WHERE field = fie AND code=cod;
      return res ;
   END;
-$_$;
+$$;
 
 CREATE TABLE litho (
 field 	varchar(50) NOT NULL,
@@ -1187,7 +1187,7 @@ CREATE FUNCTION getlitho(fi character varying, _id character varying) RETURNS te
 	 WHERE field = fie AND code=cod;
      return res ;
   END;
-$_$;
+$$;
 
 CREATE TABLE pal(
 pal_code  varchar(20) UNIQUE NOT NULL,
