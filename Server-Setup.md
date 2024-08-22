@@ -40,7 +40,7 @@ sudo apt-get install gdal-bin proj-bin libgdal-dev libproj-dev</pre>
 <pre>sudo R
  install.packages('DT')
  install.packages('rpostgis')
- install.packages('rgdal')
+ install.packages('terra')
  install.packages('leaflet')
  install.packages('leaflet.extras')
  install.packages('glue')
