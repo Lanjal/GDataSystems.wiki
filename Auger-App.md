@@ -1,8 +1,6 @@
 <h1>GDS-Auger App</h1>
 <p>Each app uses OSM map tiles OSM (Open Street Map) with the programmed sampling points on it. Each collection point is converted into a marker that, when clicked, pops-up a menu particular to each app type. The menu will allow a particular form to be displayed and the data can be loaded internally into the tablet database (offline). The coordinates and elevation data are collected automatically by the tablet GPS. After returning from the field all the collected data can be uploaded to the main database located on a remote server using the available internet connection. The app also stores all the data internally using CSV file format as a backup. The system works exclusively using Latitude-Longitude on WGS-84 datum and all conversions are handled automatically by the app during the upload process adjusting them to the defined database datum (database SRID).</p>
 <p>After installing the App from the Google Play Store on your tablet and loading the basemaps and AOI start it by clicking on the app icon.</p>
-<p>The database connection dialog will appear asking to fill the connection parameters. Fill all information if you are going to upload any internal data already stored in the tablet. Otherwise just select the right UTM zone, type an username and press Enter.</p>
-<img width="900" alt="Captura de Tela 2023-08-17 às 05 16 09" src="https://github.com/Lanjal/GDataSystems/assets/18151972/4df481ce-6169-472a-8d6d-e26478574f76"><br><br>
 <p>The following map screen will appear showing your current location as a yellow person or a white triangle.</p>
 <img width="900" alt="Captura de Tela 2023-08-17 às 05 17 39" src="https://github.com/Lanjal/GDataSystems/assets/18151972/87ff0f2d-0d58-48c8-a9dc-973141e896a7"><br><br>
 <p>The app menu is displayed by sliding your finger towards the screen centre at the tablet left border.</p>
@@ -36,14 +34,6 @@
 <img width="900" alt="Captura de Tela 2023-08-17 às 05 45 23" src="https://github.com/Lanjal/GDataSystems/assets/18151972/1c302c6c-ad4d-4778-9852-1d9d0b09e286"><br><br>
 <p>Geophysical map</p>
 <img width="900" alt="Captura de Tela 2023-08-17 às 05 46 04" src="https://github.com/Lanjal/GDataSystems/assets/18151972/805d48be-64ae-4d7a-8b8d-eae2ec39d516"><br><br>
-<p>The data collected is uploaded to the server using the menu item Upload internal points to server. Prior to upload the data make sure that you have entered the correct credentials when you started the App (username, password, host, database name and SRID).</p>
-<p>The following screen message is displayed and note that automatically two CSV files are saved internally with the data collected (header and intervals).</p>
-<img width="900" alt="Captura de Tela 2023-08-17 às 05 49 24" src="https://github.com/Lanjal/GDataSystems/assets/18151972/a312ed01-503e-45b8-b685-bc6d80eb0a09"><br><br>
-<p>If you entered wrong credentials the following message (Connection Error) will be displayed:</p>
-<img width="900" alt="Captura de Tela 2023-08-17 às 05 50 12" src="https://github.com/Lanjal/GDataSystems/assets/18151972/57bd648e-e876-43fd-8d27-029fceac5105"><br><br>
-<p>If a duplicate or problem occur during the upload you will get the following message (Error Uploading Data):</p>
-<p> But, if everything goes OK, the following message will be displayed (Data Uploaded):</p>
-<img width="900" alt="Captura de Tela 2023-08-17 às 05 51 05" src="https://github.com/Lanjal/GDataSystems/assets/18151972/d65623e0-62c7-49ff-bff1-eae174d06f1b"><br><br>
 <p>To clean the internal database data select Erase internal data from the menu.</p>
 <img width="900" alt="Captura de Tela 2023-08-17 às 05 51 54" src="https://github.com/Lanjal/GDataSystems/assets/18151972/88a4ae19-24f6-4b5f-b96a-9a222053e763"><br><br>
 <p>After confirming using YES, the data will be backed-up as an internal app file and the collected data erased from the tablet.</p>
